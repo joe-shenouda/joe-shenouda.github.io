@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://joe-shenouda.github.io/sitemap.xml

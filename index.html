@@ -10,6 +10,8 @@
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#0b1220" />
   <link rel="canonical" href="https://joe-shenouda.github.io/" />
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+  <script>try { var t = localStorage.getItem("portfolio-theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1220'/%3E%3Ctext x='32' y='43' font-size='30' font-family='Arial,sans-serif' font-weight='700' fill='%2338bdf8' text-anchor='middle'%3EJS%3C/text%3E%3C/svg%3E" />
 
   <meta property="og:type" content="website" />
@@ -168,6 +170,43 @@
       html { scroll-behavior: auto; }
       .btn, .project, .shot img { transition: none; }
     }
+
+    .theme-toggle { cursor: pointer; font-family: inherit; }
+    html[data-theme="light"] {
+      --bg: #f3f6fd;
+      --bg-soft: #ffffff;
+      --card: #ffffff;
+      --card-hover: #f8fbff;
+      --border: rgba(15, 23, 42, 0.14);
+      --text: #0b1220;
+      --muted: #46577a;
+      --accent: #0369a1;
+      --accent-soft: rgba(2, 132, 199, 0.12);
+      --focus: #b45309;
+    }
+    html[data-theme="light"] body {
+      background: radial-gradient(1100px 520px at 88% -8%, rgba(2, 132, 199, 0.14), transparent 60%), radial-gradient(900px 480px at -10% 18%, rgba(79, 70, 229, 0.1), transparent 60%), var(--bg);
+    }
+    html[data-theme="light"] .eyebrow { color: var(--accent); }
+    html[data-theme="light"] .headline { color: #0b1220; }
+    html[data-theme="light"] .btn { background: #ffffff; }
+    html[data-theme="light"] .btn:hover { background: var(--accent-soft); }
+    html[data-theme="light"] .btn.primary { background: var(--accent); color: #ffffff; }
+    html[data-theme="light"] .btn.primary:hover { background: #0284c7; }
+    html[data-theme="light"] .monogram { background: linear-gradient(145deg, rgba(2, 132, 199, 0.16), rgba(79, 70, 229, 0.1)); color: var(--accent); box-shadow: 0 20px 50px rgba(15, 23, 42, 0.14); }
+    html[data-theme="light"] .stat, html[data-theme="light"] .panel { background: rgba(255, 255, 255, 0.9); }
+    html[data-theme="light"] .project { box-shadow: 0 8px 22px rgba(15, 23, 42, 0.08); }
+    html[data-theme="light"] .project p, html[data-theme="light"] .panel li, html[data-theme="light"] .highlight p { color: #334155; }
+    html[data-theme="light"] .panel h3 { color: #0b1220; }
+    html[data-theme="light"] .tag, html[data-theme="light"] .clearance { color: #075985; }
+    html[data-theme="light"] .badge { background: rgba(2, 132, 199, 0.1); }
+    html[data-theme="light"] .tag { background: rgba(2, 132, 199, 0.1); border-color: rgba(2, 132, 199, 0.28); }
+    html[data-theme="light"] .project-links a, html[data-theme="light"] .repo-list a { color: #0b1220; background: #ffffff; }
+    html[data-theme="light"] .highlight { background: linear-gradient(120deg, rgba(251, 191, 36, 0.14), rgba(255, 255, 255, 0.85)); }
+    html[data-theme="light"] .highlight strong { color: #92400e; }
+    html[data-theme="light"] .shot { background: #e2e8f5; }
+    html[data-theme="light"] .clearance { background: rgba(22, 163, 74, 0.12); border-color: rgba(22, 163, 74, 0.35); color: #166534; }
+    @media (prefers-reduced-motion: reduce) { html[data-theme] * { transition: none !important; } }
   </style>
 </head>
 <body>
@@ -188,6 +227,7 @@
             <a class="btn" href="https://github.com/joe-shenouda" target="_blank" rel="noopener noreferrer">GitHub</a>
             <a class="btn" href="https://x.com/JoeyShenouda" target="_blank" rel="noopener noreferrer">X</a>
             <a class="btn" href="https://shenouda.nl" target="_blank" rel="noopener noreferrer">shenouda.nl</a>
+            <button class="btn theme-toggle" id="theme-toggle" type="button" aria-label="Switch colour theme">Light mode</button>
           </div>
         </div>
         <div class="monogram" aria-hidden="true">JS</div>
@@ -307,7 +347,59 @@
             <p>Runnable MVP foundation for the Terra Nova platform: Next.js web app, Fastify API, live Open-Meteo weather layers, timeline controls and automated tests.</p>
             <div class="tags"><span class="tag">TypeScript</span><span class="tag">Next.js</span><span class="tag">Fastify</span></div>
             <div class="project-links">
+              <a href="https://joe-shenouda.github.io/TerraNova/" target="_blank" rel="noopener noreferrer">Live demo</a>
               <a href="https://github.com/joe-shenouda/TerraNova" target="_blank" rel="noopener noreferrer">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="shot"><img src="https://raw.githubusercontent.com/joe-shenouda/proxy-scraper/main/screenshot.png" alt="ProxyScraper validating public proxies in a terminal" loading="lazy" width="1280" height="720" /></div>
+          <div class="project-body">
+            <h3>ProxyScraper</h3>
+            <p>Collect, validate and rank public HTTP, SOCKS4 and SOCKS5 proxies with live latency and exit-IP checks, geo enrichment and CSV/JSON export.</p>
+            <div class="tags"><span class="tag">Python</span><span class="tag">httpx</span><span class="tag">Async</span></div>
+            <div class="project-links">
+              <a href="https://joe-shenouda.github.io/proxy-scraper/" target="_blank" rel="noopener noreferrer">Docs</a>
+              <a href="https://github.com/joe-shenouda/proxy-scraper" target="_blank" rel="noopener noreferrer">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="shot"><img src="https://raw.githubusercontent.com/joe-shenouda/Secure-Password-Generator/main/screenshot.png" alt="Secure Password Generator showing a generated password and strength meter" loading="lazy" width="1280" height="720" /></div>
+          <div class="project-body">
+            <h3>Secure Password Generator</h3>
+            <p>Strong passwords and EFF passphrases built with Python's secrets module, with a strength meter, policy profiles, health check and desktop GUI.</p>
+            <div class="tags"><span class="tag">Python</span><span class="tag">CLI + GUI</span><span class="tag">Zero deps</span></div>
+            <div class="project-links">
+              <a href="https://joe-shenouda.github.io/Secure-Password-Generator/" target="_blank" rel="noopener noreferrer">Docs</a>
+              <a href="https://github.com/joe-shenouda/Secure-Password-Generator" target="_blank" rel="noopener noreferrer">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="shot"><img src="https://raw.githubusercontent.com/joe-shenouda/infinite-minecraft-html/main/screenshot.png" alt="Infinite Minecraft-like world rendered in the browser" loading="lazy" width="1280" height="720" /></div>
+          <div class="project-body">
+            <h3>Infinite Minecraft</h3>
+            <p>An infinite procedurally generated Minecraft-style world with block building and flying, bundled in one HTML file.</p>
+            <div class="tags"><span class="tag">HTML</span><span class="tag">Three.js</span><span class="tag">Procedural</span></div>
+            <div class="project-links">
+              <a href="https://joe-shenouda.github.io/infinite-minecraft-html/" target="_blank" rel="noopener noreferrer">Live demo</a>
+              <a href="https://github.com/joe-shenouda/infinite-minecraft-html" target="_blank" rel="noopener noreferrer">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="shot"><img src="https://raw.githubusercontent.com/joe-shenouda/clawdbot-moltbot-openclaw-detector/main/screenshot.png" alt="OpenClaw security detector scan result in PowerShell" loading="lazy" width="1280" height="720" /></div>
+          <div class="project-body">
+            <h3>OpenClaw Detector</h3>
+            <p>PowerShell scanner that detects exposed OpenClaw, MoltBot and ClawdBot AI agents on port 18789, with JSON output, -Quiet mode, -Fix guidance and Pester tests.</p>
+            <div class="tags"><span class="tag">PowerShell</span><span class="tag">Security</span><span class="tag">Scanner</span></div>
+            <div class="project-links">
+              <a href="https://github.com/joe-shenouda/clawdbot-moltbot-openclaw-detector" target="_blank" rel="noopener noreferrer">Code</a>
             </div>
           </div>
         </article>
@@ -370,5 +462,26 @@
       <span class="clearance">⭐ Active security clearance</span>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var button = document.getElementById("theme-toggle");
+      function apply(theme, persist) {
+        root.dataset.theme = theme;
+        if (button) {
+          button.textContent = theme === "light" ? "Dark mode" : "Light mode";
+          button.setAttribute("aria-pressed", theme === "light" ? "true" : "false");
+        }
+        if (persist) { try { localStorage.setItem("portfolio-theme", theme); } catch (e) {} }
+      }
+      apply(root.dataset.theme === "light" ? "light" : "dark", false);
+      if (button) {
+        button.addEventListener("click", function () {
+          apply(root.dataset.theme === "light" ? "dark" : "light", true);
+        });
+      }
+    })();
+  </script>
 </body>
 </html>
