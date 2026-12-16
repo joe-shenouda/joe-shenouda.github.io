@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Joe Shenouda - CV</title>
+<meta name="description" content="Curriculum vitae of Joe Shenouda - cybersecurity leader, CISO and builder of open-source security tools." />
+<link rel="canonical" href="https://joe-shenouda.github.io/cv.html" />
+<style>
+  @page { size: A4; margin: 14mm 15mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif; color: #0f172a; background: #eef2f8; line-height: 1.5; font-size: 10.5pt; }
+  .page { max-width: 820px; margin: 24px auto; background: #fff; padding: 34px 40px 30px; border-radius: 10px; box-shadow: 0 10px 30px rgba(15, 23, 42, .12); }
+  header { display: flex; justify-content: space-between; gap: 20px; border-bottom: 2px solid #0f172a; padding-bottom: 12px; margin-bottom: 14px; }
+  h1 { font-size: 24pt; letter-spacing: -.02em; line-height: 1.1; }
+  .role { color: #0369a1; font-weight: 600; margin-top: 4px; }
+  .contact { text-align: right; font-size: 9pt; color: #334155; line-height: 1.6; }
+  .contact a { color: #0369a1; text-decoration: none; }
+  h2 { font-size: 10.5pt; text-transform: uppercase; letter-spacing: .1em; color: #0369a1; margin: 14px 0 6px; border-bottom: 1px solid #cbd5e1; padding-bottom: 3px; }
+  p, li { font-size: 10pt; color: #1e293b; }
+  ul { padding-left: 17px; display: grid; gap: 3px; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 5px 28px; }
+  .item { margin-bottom: 7px; }
+  .item b { color: #0f172a; }
+  .tags { color: #475569; font-size: 9pt; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  footer { margin-top: 14px; border-top: 1px solid #cbd5e1; padding-top: 8px; font-size: 8.5pt; color: #64748b; display: flex; justify-content: space-between; }
+  .no-print { text-align: center; margin: 16px 0; }
+  .no-print a, .no-print button { display: inline-block; margin: 0 6px; padding: 9px 16px; border-radius: 999px; border: 1px solid #cbd5e1; background: #fff; color: #0f172a; font: 600 13px system-ui; text-decoration: none; cursor: pointer; }
+  @media print { body { background: #fff; } .page { margin: 0; padding: 0; box-shadow: none; max-width: none; border-radius: 0; } .no-print { display: none; } }
+  @media (max-width: 640px) { .two, .cols { grid-template-columns: 1fr; } header { flex-direction: column; } .contact { text-align: left; } }
+</style>
+</head>
+<body>
+  <div class="no-print"><a href="/">Portfolio</a><a href="cv.pdf" download>Download PDF</a><button onclick="window.print()">Print / Save as PDF</button></div>
+  <main class="page">
+    <header>
+      <div>
+        <h1>Joe Shenouda</h1>
+        <div class="role">Cybersecurity Leader &middot; CISO &middot; Hands-on Builder</div>
+      </div>
+      <div class="contact">
+        <a href="https://www.shenouda.nl">shenouda.nl</a> &middot; <a href="https://joe-shenouda.github.io/">joe-shenouda.github.io</a><br />
+        <a href="https://github.com/joe-shenouda">github.com/joe-shenouda</a> &middot; <a href="https://www.linkedin.com/in/josephshenouda/">LinkedIn</a> &middot; <a href="https://x.com/JoeyShenouda">X</a><br />
+        Benelux, Middle-East &amp; Nordics &middot; Active security clearance
+      </div>
+    </header>
+
+    <h2>Profile</h2>
+    <p>Results-oriented and strategic cybersecurity leader with extensive experience in complex security operations and transformations on an international scale. Bridges deep technical execution with executive-level strategy, with a background spanning corporate leadership, elite consulting and military cyber operations. Builds and maintains open-source security tooling and hands-on labs.</p>
+
+    <h2>Core competencies</h2>
+    <div class="two">
+      <ul>
+        <li><b>Leadership:</b> CISO / ISO / security management, strategic roadmap development, NIS2 and ISO 2700x frameworks, team leadership and mentoring, stakeholder management.</li>
+      </ul>
+      <ul>
+        <li><b>Technical:</b> threat intelligence and OSINT, incident response and CSIRT, security architecture and design, vulnerability management, SOC and SIEM operations.</li>
+      </ul>
+    </div>
+
+    <h2>Selected open-source projects</h2>
+    <div class="item"><b>IPTV-Viewer</b> - browser IPTV player: HLS.js with native fallback, grouped channel navigation, XMLTV programme guide, favourites and recently watched, installable PWA with offline shell and HTTPS relay. <span class="tags">TypeScript, Vite, HLS.js, 20 tests, GitHub Actions.</span></div>
+    <div class="item"><b>CloudChef</b> - zero-dependency client-side log analysis console for AWS CloudTrail, AWS GuardDuty, VPC Flow Logs, Okta, Azure Activity and GCP Audit logs, with MITRE ATT&amp;CK mapping, saved cases and case-report export. <span class="tags">JavaScript, Web Worker.</span></div>
+    <div class="item"><b>TerraNova</b> - geospatial intelligence MVP: Next.js and Fastify monorepo with a Cesium globe, live Open-Meteo geocoding and weather, USGS earthquake layer and click-to-pin reverse geocoding. <span class="tags">TypeScript, Next.js, Fastify, static GitHub Pages demo.</span></div>
+    <div class="item"><b>OSINT Tools</b> - curated catalogue of 1,100+ OSINT resources across 72 categories with a searchable static site, weekly automated link checks and issue reporting. <span class="tags">JavaScript, GitHub Actions.</span></div>
+    <div class="item"><b>Awesome Cyber Skills</b> - 4.8k-star awesome list of hands-on cybersecurity labs and vulnerable environments, with awesome-lint CI, weekly link checks and contributor templates.</div>
+    <div class="item"><b>Windows-Security-Checks</b> - PowerShell Windows 11 posture audit (Secure Boot, VBS, Credential Guard, TPM, Defender, ASR, firewall, LAPS, TLS, local admins and more) with scoring, history diffs, remediation preview and Pester tests. <span class="tags">PowerShell, 27 checks.</span></div>
+    <div class="item"><b>Secure-Password-Generator</b> - Python CLI/GUI and WebCrypto browser PWA for strong passwords and EFF passphrases with a strength meter and opt-in HIBP k-anonymity breach check.</div>
+    <div class="item"><b>ProxyScraper &amp; OpenClaw Detector</b> - async Python proxy collector/validator with a live dashboard, and a PowerShell scanner for exposed OpenClaw/MoltBot AI agents on port 18789.</div>
+    <p class="tags" style="margin-top:6px">Full portfolio of 15 repositories: <a href="https://github.com/joe-shenouda">github.com/joe-shenouda</a></p>
+
+    <h2>Experience highlights</h2>
+    <ul>
+      <li>Experience with leading companies, including Verizon and Accenture.</li>
+      <li>Specialises in operational cybersecurity for large organisations.</li>
+      <li>Advised NATO and the Dutch Judiciary on information security; led cybersecurity projects for the Defense Cyber Command.</li>
+      <li>Led international teams of up to 80 security experts and builds security departments from the ground up.</li>
+      <li>Uses industry standards such as ISO, NIST and CIS Controls for best practices.</li>
+    </ul>
+
+    <h2>Accolades &amp; activities</h2>
+    <ul>
+      <li>Named one of the 50 most talented young leaders in the Netherlands by MT Magazine.</li>
+      <li>Received the Goudhaantje Award in 2019.</li>
+      <li>Actively participates in OSINT tasks and maintains open-source security tools and hands-on labs.</li>
+    </ul>
+
+    <footer>
+      <span>Joe Shenouda &middot; shenouda.nl</span>
+      <span>References available on request &middot; Active security clearance</span>
+    </footer>
+  </main>
+</body>
+</html>
