@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-16T10:09:11Z",
+ "generated_at": "2026-12-16T10:12:18Z",
  "repos": [
   {
    "repo": "awesome-cyber-skills",
    "description": "Hands-on cybersecurity labs, vulnerable applications and cyber ranges for practicing offensive and defensive security skills",
    "homepage": "https://www.shenouda.nl",
    "stars": 4858,
-   "latest_release": "15-12-2026",
+   "latest_release": "16-12-2026",
    "workflow": "CI",
    "workflow_conclusion": "success",
-   "dependabot_open": 0,
+   "dependabot_open": null,
    "live_status": null
   },
   {
@@ -17,10 +17,10 @@
    "description": "PowerShell script that audits the security posture of Windows 11: Secure Boot, VBS, Credential Guard, TPM, Defender hardening, ASR rules, firewall, BitLocker, RDP, SMB, LAPS and more. Writes a timestamped report.",
    "homepage": "https://joe-shenouda.github.io/Windows-Security-Checks/",
    "stars": 29,
-   "latest_release": "2.0",
+   "latest_release": "2.1",
    "workflow": "Deploy docs to GitHub Pages",
    "workflow_conclusion": "success",
-   "dependabot_open": 0,
+   "dependabot_open": null,
    "live_status": 200
   },
   {
@@ -28,10 +28,10 @@
    "description": "Async Python script that collects public proxy lists from several sources with httpx and saves them to proxies.txt.",
    "homepage": "https://joe-shenouda.github.io/proxy-scraper/",
    "stars": 6,
-   "latest_release": "2.0",
+   "latest_release": "2.1",
    "workflow": "Tests",
    "workflow_conclusion": "success",
-   "dependabot_open": 0,
+   "dependabot_open": null,
    "live_status": 200
   },
   {
@@ -39,10 +39,10 @@
    "description": "Joe Shenouda | Cybersecurity leader and builder of open-source security tools - personal GitHub profile.",
    "homepage": "https://joe-shenouda.github.io/",
    "stars": 4,
-   "latest_release": "v1.0",
+   "latest_release": "v1.1",
    "workflow": "OpenSSF Scorecard",
    "workflow_conclusion": "success",
-   "dependabot_open": 0,
+   "dependabot_open": null,
    "live_status": null
   },
   {
@@ -50,10 +50,10 @@
    "description": "Lightweight single-file Python script that generates strong random passwords with Python's secrets module.",
    "homepage": "https://joe-shenouda.github.io/Secure-Password-Generator/",
    "stars": 3,
-   "latest_release": "2.0",
+   "latest_release": "2.1",
    "workflow": "Deploy web app to GitHub Pages",
-   "workflow_conclusion": "success",
-   "dependabot_open": 0,
+   "workflow_conclusion": null,
+   "dependabot_open": null,
    "live_status": 200
   },
   {
@@ -61,10 +61,10 @@
    "description": "The Cyber-Consult Desktop is an interactive web-based desktop environment mimicking the appearance and functionality of a traditional operating system desktop. This project includes a customizable desktop background, interactive desktop icons, draggable and resizable application windows, and a functional taskbar with a start menu and clock.",
    "homepage": "https://joe-shenouda.github.io/Interactive-Desktop-Environment/",
    "stars": 3,
-   "latest_release": "v1.0",
+   "latest_release": "v1.1",
    "workflow": "OpenSSF Scorecard",
    "workflow_conclusion": "success",
-   "dependabot_open": 0,
+   "dependabot_open": null,
    "live_status": 200
   },
   {
@@ -72,10 +72,10 @@
    "description": "An Infinite Minecraft-like World in only 1 single HTML file",
    "homepage": "https://joe-shenouda.github.io/infinite-minecraft-html/",
    "stars": 2,
-   "latest_release": "v1.0",
+   "latest_release": "v1.1",
    "workflow": "OpenSSF Scorecard",
    "workflow_conclusion": "success",
-   "dependabot_open": 0,
+   "dependabot_open": null,
    "live_status": 200
   },
   {
@@ -83,10 +83,10 @@
    "description": "Browser IPTV player with HLS.js playback, grouped channel navigation by country, language and category, and an HTTPS relay fallback for HTTP-only streams.",
    "homepage": "https://joe-shenouda.github.io/IPTV-Viewer/",
    "stars": 1,
-   "latest_release": "v1.0",
+   "latest_release": "v1.1",
    "workflow": "Deploy to GitHub Pages",
-   "workflow_conclusion": "success",
-   "dependabot_open": 0,
+   "workflow_conclusion": null,
+   "dependabot_open": null,
    "live_status": 200
   },
   {
@@ -94,10 +94,10 @@
    "description": "Free security scanner to detect exposed OpenClaw/MoltBot AI agents on Port 18789.",
    "homepage": "https://www.shenouda.nl",
    "stars": 1,
-   "latest_release": "1.0",
+   "latest_release": "1.1",
    "workflow": "OpenSSF Scorecard",
    "workflow_conclusion": "success",
-   "dependabot_open": 0,
+   "dependabot_open": null,
    "live_status": null
   },
   {
@@ -105,10 +105,10 @@
    "description": "Voronoi stippling dot-art generator: turn photos into dot art in your browser with presets and offline support.",
    "homepage": "https://joe-shenouda.github.io/dots/",
    "stars": 1,
-   "latest_release": "v1.0",
+   "latest_release": "v1.1",
    "workflow": "CI",
-   "workflow_conclusion": "success",
-   "dependabot_open": 0,
+   "workflow_conclusion": "failure",
+   "dependabot_open": null,
    "live_status": 200
   },
   {
@@ -116,10 +116,10 @@
    "description": "Runnable MVP foundation for the Terra Nova platform: a Next.js web app, a Fastify API and shared packages.",
    "homepage": "https://joe-shenouda.github.io/TerraNova/",
    "stars": 1,
-   "latest_release": "v0.1.0",
+   "latest_release": "v0.2.0",
    "workflow": "Deploy static demo to GitHub Pages",
    "workflow_conclusion": "success",
-   "dependabot_open": 0,
+   "dependabot_open": null,
    "live_status": 200
   },
   {
@@ -127,10 +127,10 @@
    "description": "Vite and React interface for the Venice image generation API with bring-your-own-key, demo mode and aspect presets.",
    "homepage": "https://joe-shenouda.github.io/Venice-API-Image-Generator2/",
    "stars": 1,
-   "latest_release": "v1.0",
+   "latest_release": "v1.1",
    "workflow": "CI",
-   "workflow_conclusion": "success",
-   "dependabot_open": 0,
+   "workflow_conclusion": null,
+   "dependabot_open": null,
    "live_status": 200
   },
   {
@@ -138,10 +138,10 @@
    "description": "CloudChef \u2014 a zero-dependency, 100% client-side log analysis console for AWS CloudTrail, Okta System Logs, and Azure Activity exports.",
    "homepage": "https://joe-shenouda.github.io/cloudchef/",
    "stars": 1,
-   "latest_release": "v3",
+   "latest_release": "v4",
    "workflow": "CI",
    "workflow_conclusion": "success",
-   "dependabot_open": 0,
+   "dependabot_open": null,
    "live_status": 200
   },
   {
@@ -149,10 +149,10 @@
    "description": "Personal portfolio of Joe Shenouda: cybersecurity projects, live demos and open-source security tools.",
    "homepage": "https://joe-shenouda.github.io/",
    "stars": 1,
-   "latest_release": "v1.0",
-   "workflow": "OpenSSF Scorecard",
-   "workflow_conclusion": "success",
-   "dependabot_open": 0,
+   "latest_release": "v1.1",
+   "workflow": "Portfolio health",
+   "workflow_conclusion": null,
+   "dependabot_open": null,
    "live_status": 200
   },
   {
@@ -160,10 +160,10 @@
    "description": "Curated OSINT tools and resources for information gathering, cybersecurity, reverse searching, bug bounty, trust and safety, and red team operations.",
    "homepage": "https://joe-shenouda.github.io/osint-tools/",
    "stars": 59,
-   "latest_release": "1.1",
+   "latest_release": "1.2",
    "workflow": "Deploy catalogue to GitHub Pages",
    "workflow_conclusion": "success",
-   "dependabot_open": 0,
+   "dependabot_open": null,
    "live_status": 200
   }
  ]
