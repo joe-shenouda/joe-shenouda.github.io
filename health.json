@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-16T10:12:18Z",
+ "generated_at": "2026-12-17T12:52:03Z",
  "repos": [
   {
    "repo": "awesome-cyber-skills",
    "description": "Hands-on cybersecurity labs, vulnerable applications and cyber ranges for practicing offensive and defensive security skills",
    "homepage": "https://www.shenouda.nl",
-   "stars": 4858,
+   "stars": 4862,
    "latest_release": "16-12-2026",
-   "workflow": "CI",
-   "workflow_conclusion": "success",
+   "workflow": "Dependabot auto-merge",
+   "workflow_conclusion": "skipped",
    "dependabot_open": null,
    "live_status": null
   },
@@ -17,7 +17,7 @@
    "description": "PowerShell script that audits the security posture of Windows 11: Secure Boot, VBS, Credential Guard, TPM, Defender hardening, ASR rules, firewall, BitLocker, RDP, SMB, LAPS and more. Writes a timestamped report.",
    "homepage": "https://joe-shenouda.github.io/Windows-Security-Checks/",
    "stars": 29,
-   "latest_release": "2.1",
+   "latest_release": "v3.0.0",
    "workflow": "Deploy docs to GitHub Pages",
    "workflow_conclusion": "success",
    "dependabot_open": null,
@@ -52,7 +52,7 @@
    "stars": 3,
    "latest_release": "2.1",
    "workflow": "Deploy web app to GitHub Pages",
-   "workflow_conclusion": null,
+   "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": 200
   },
@@ -73,7 +73,7 @@
    "homepage": "https://joe-shenouda.github.io/infinite-minecraft-html/",
    "stars": 2,
    "latest_release": "v1.1",
-   "workflow": "OpenSSF Scorecard",
+   "workflow": "Dependabot auto-merge",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": 200
@@ -84,8 +84,8 @@
    "homepage": "https://joe-shenouda.github.io/IPTV-Viewer/",
    "stars": 1,
    "latest_release": "v1.1",
-   "workflow": "Deploy to GitHub Pages",
-   "workflow_conclusion": null,
+   "workflow": "Dependabot auto-merge",
+   "workflow_conclusion": "skipped",
    "dependabot_open": null,
    "live_status": 200
   },
@@ -94,9 +94,9 @@
    "description": "Free security scanner to detect exposed OpenClaw/MoltBot AI agents on Port 18789.",
    "homepage": "https://www.shenouda.nl",
    "stars": 1,
-   "latest_release": "1.1",
-   "workflow": "OpenSSF Scorecard",
-   "workflow_conclusion": "success",
+   "latest_release": "v1.2.0",
+   "workflow": "Signed release",
+   "workflow_conclusion": "failure",
    "dependabot_open": null,
    "live_status": null
   },
@@ -107,7 +107,7 @@
    "stars": 1,
    "latest_release": "v1.1",
    "workflow": "CI",
-   "workflow_conclusion": "failure",
+   "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": 200
   },
@@ -129,7 +129,7 @@
    "stars": 1,
    "latest_release": "v1.1",
    "workflow": "CI",
-   "workflow_conclusion": null,
+   "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": 200
   },
@@ -150,8 +150,8 @@
    "homepage": "https://joe-shenouda.github.io/",
    "stars": 1,
    "latest_release": "v1.1",
-   "workflow": "Portfolio health",
-   "workflow_conclusion": null,
+   "workflow": "Dependabot auto-merge",
+   "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": 200
   },
