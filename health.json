@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T13:08:46Z",
+ "generated_at": "2026-12-17T14:07:33Z",
  "repos": [
   {
    "repo": "awesome-cyber-skills",
    "description": "Hands-on cybersecurity labs, vulnerable applications and cyber ranges for practicing offensive and defensive security skills",
    "homepage": "https://www.shenouda.nl",
-   "stars": 4862,
+   "stars": 4863,
    "latest_release": "16-12-2026",
    "workflow": "CI",
    "workflow_conclusion": "success",
@@ -165,6 +165,18 @@
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": 200
+  },
+  {
+   "repo": "pg-migration-skill",
+   "description": "Stop AI coding agents from shipping table-locking PostgreSQL migrations. Agent Skill + deterministic SQL analyzer + read-only MCP v2 server. 100% local.",
+   "homepage": "https://www.npmjs.com/package/pg-migration-skill-mcp",
+   "stars": 1,
+   "latest_release": "v0.3.1",
+   "workflow": "CI - Skill Spec, Evals & MCP Build",
+   "workflow_conclusion": "success",
+   "dependabot_open": null,
+   "live_status": null,
+   "npm_version": "0.3.0"
   }
  ]
 }
