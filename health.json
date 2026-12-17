@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T14:07:33Z",
+ "generated_at": "2026-12-17T16:00:28Z",
  "repos": [
   {
    "repo": "awesome-cyber-skills",
@@ -150,7 +150,7 @@
    "homepage": "https://joe-shenouda.github.io/",
    "stars": 1,
    "latest_release": "v1.1",
-   "workflow": "Live smoke tests",
+   "workflow": "Portfolio health",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": 200
@@ -171,7 +171,7 @@
    "description": "Stop AI coding agents from shipping table-locking PostgreSQL migrations. Agent Skill + deterministic SQL analyzer + read-only MCP v2 server. 100% local.",
    "homepage": "https://www.npmjs.com/package/pg-migration-skill-mcp",
    "stars": 1,
-   "latest_release": "v0.3.1",
+   "latest_release": "v0.3.2",
    "workflow": "CI - Skill Spec, Evals & MCP Build",
    "workflow_conclusion": "success",
    "dependabot_open": null,
