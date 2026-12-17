@@ -36,15 +36,22 @@ for name in REPOS:
     wfs = gh("/repos/" + OWNER + "/" + name + "/actions/workflows") or {}
     run_label = "no workflows"
     run_ok = None
+    candidates = []
     for w in (wfs.get("workflows") or []):
         if w.get("path", "").startswith("dynamic/"):
             continue
-        runs = gh("/repos/" + OWNER + "/" + name + "/actions/workflows/" + w["path"].split("/")[-1] + "/runs?per_page=1") or {}
-        wr = (runs.get("workflow_runs") or [])
-        if wr:
-            run_ok = wr[0].get("conclusion")
-            run_label = w.get("name", "workflow")
+        runs = gh("/repos/" + OWNER + "/" + name + "/actions/workflows/" + w["path"].split("/")[-1] + "/runs?per_page=5") or {}
+        for wr in (runs.get("workflow_runs") or []):
+            if wr.get("status") != "completed":
+                continue
+            conclusion = wr.get("conclusion")
+            if conclusion in (None, "skipped", "cancelled", "neutral", "action_required", "stale"):
+                continue
+            candidates.append((wr.get("created_at") or "", w.get("name", "workflow"), conclusion))
             break
+    if candidates:
+        candidates.sort(key=lambda item: item[0], reverse=True)
+        _, run_label, run_ok = candidates[0]
     alerts = gh("/repos/" + OWNER + "/" + name + "/dependabot/alerts?state=open&per_page=100")
     alert_count = len(alerts) if isinstance(alerts, list) else None
     live_status = None
