@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T12:53:14Z",
+ "generated_at": "2026-12-17T13:08:46Z",
  "repos": [
   {
    "repo": "awesome-cyber-skills",
@@ -150,7 +150,7 @@
    "homepage": "https://joe-shenouda.github.io/",
    "stars": 1,
    "latest_release": "v1.1",
-   "workflow": "Portfolio health",
+   "workflow": "Live smoke tests",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": 200
