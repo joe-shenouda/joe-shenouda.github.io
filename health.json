@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T12:52:03Z",
+ "generated_at": "2026-12-17T12:53:14Z",
  "repos": [
   {
    "repo": "awesome-cyber-skills",
@@ -7,8 +7,8 @@
    "homepage": "https://www.shenouda.nl",
    "stars": 4862,
    "latest_release": "16-12-2026",
-   "workflow": "Dependabot auto-merge",
-   "workflow_conclusion": "skipped",
+   "workflow": "CI",
+   "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": null
   },
@@ -84,8 +84,8 @@
    "homepage": "https://joe-shenouda.github.io/IPTV-Viewer/",
    "stars": 1,
    "latest_release": "v1.1",
-   "workflow": "Dependabot auto-merge",
-   "workflow_conclusion": "skipped",
+   "workflow": "Deploy to GitHub Pages",
+   "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": 200
   },
@@ -95,8 +95,8 @@
    "homepage": "https://www.shenouda.nl",
    "stars": 1,
    "latest_release": "v1.2.0",
-   "workflow": "Signed release",
-   "workflow_conclusion": "failure",
+   "workflow": "Validate",
+   "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": null
   },
@@ -150,7 +150,7 @@
    "homepage": "https://joe-shenouda.github.io/",
    "stars": 1,
    "latest_release": "v1.1",
-   "workflow": "Dependabot auto-merge",
+   "workflow": "Portfolio health",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": 200
