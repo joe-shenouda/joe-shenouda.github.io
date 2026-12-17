@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Build health.json (and a markdown digest) for all 15 public repositories."""
+"""Build health.json (and a markdown digest) for all 16 public repositories."""
 import json, os, sys, time
 import requests
 
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 OWNER = "joe-shenouda"
-REPOS = ["awesome-cyber-skills","Windows-Security-Checks","proxy-scraper","joe-shenouda","Secure-Password-Generator","Interactive-Desktop-Environment","infinite-minecraft-html","IPTV-Viewer","clawdbot-moltbot-openclaw-detector","dots","TerraNova","Venice-API-Image-Generator2","cloudchef","joe-shenouda.github.io","osint-tools"]
+REPOS = ["awesome-cyber-skills","Windows-Security-Checks","proxy-scraper","joe-shenouda","Secure-Password-Generator","Interactive-Desktop-Environment","infinite-minecraft-html","IPTV-Viewer","clawdbot-moltbot-openclaw-detector","dots","TerraNova","Venice-API-Image-Generator2","cloudchef","joe-shenouda.github.io","osint-tools","pg-migration-skill"]
 LIVE = {
   "IPTV-Viewer": "https://joe-shenouda.github.io/IPTV-Viewer/",
   "cloudchef": "https://joe-shenouda.github.io/cloudchef/",
@@ -20,6 +20,7 @@ LIVE = {
   "proxy-scraper": "https://joe-shenouda.github.io/proxy-scraper/",
   "joe-shenouda.github.io": "https://joe-shenouda.github.io/",
 }
+NPM = {"pg-migration-skill": "pg-migration-skill-mcp"}
 HEADERS = {"Accept": "application/vnd.github+json", "User-Agent": "joe-health", "Authorization": "Bearer " + TOKEN} if TOKEN else {"Accept": "application/vnd.github+json", "User-Agent": "joe-health"}
 
 def gh(path):
@@ -60,7 +61,15 @@ for name in REPOS:
             live_status = requests.get(LIVE[name], timeout=20, headers={"User-Agent": "Mozilla/5.0"}).status_code
         except Exception:
             live_status = 0
-    items.append({
+    npm_version = None
+    if name in NPM:
+        try:
+            npm_resp = requests.get("https://registry.npmjs.org/" + NPM[name] + "/latest", timeout=20)
+            if npm_resp.status_code == 200:
+                npm_version = npm_resp.json().get("version")
+        except Exception:
+            npm_version = None
+    item = {
         "repo": name,
         "description": repo.get("description") or "",
         "homepage": repo.get("homepage") or "",
@@ -70,13 +79,16 @@ for name in REPOS:
         "workflow_conclusion": run_ok,
         "dependabot_open": alert_count,
         "live_status": live_status,
-    })
+    }
+    if npm_version:
+        item["npm_version"] = npm_version
+    items.append(item)
 
 out_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "health.json")
 with open(out_path, "w", encoding="utf-8", newline="\n") as fh:
     json.dump({"generated_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "repos": items}, fh, indent=1)
 
-lines = ["## Portfolio health digest", "", "| Repo | Release | Workflow | Open alerts | Live |", "| --- | --- | --- | --- | --- |"]
+lines = ["## Portfolio health digest", "", "| Repo | Release | npm | Workflow | Open alerts | Live |", "| --- | --- | --- | --- | --- | --- |"]
 problems = 0
 for it in items:
     wf_state = it["workflow_conclusion"] or "n/a"
@@ -84,7 +96,7 @@ for it in items:
     if it["dependabot_open"] not in (None, 0): problems += 1
     if it["live_status"] not in (None, 200): problems += 1
     live = str(it["live_status"]) if it["live_status"] is not None else "-"
-    lines.append("| " + it["repo"] + " | " + str(it["latest_release"] or "-") + " | " + wf_state + " | " + str(it["dependabot_open"] if it["dependabot_open"] is not None else "-") + " | " + live + " |")
+    lines.append("| " + it["repo"] + " | " + str(it["latest_release"] or "-") + " | " + str(it.get("npm_version") or "-") + " | " + wf_state + " | " + str(it["dependabot_open"] if it["dependabot_open"] is not None else "-") + " | " + live + " |")
 summary = "\n".join(lines) + "\n\nProblems: " + str(problems) + "\n"
 open(os.path.join(os.path.dirname(out_path), "health.md"), "w", encoding="utf-8", newline="\n").write(summary)
 step_summary = os.environ.get("GITHUB_STEP_SUMMARY")
