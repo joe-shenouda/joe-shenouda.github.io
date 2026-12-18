@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Build health.json (and a markdown digest) for all 16 public repositories."""
+"""Build health.json (and a markdown digest) for all 17 public repositories."""
 import json, os, sys, time
 import requests
 
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 OWNER = "joe-shenouda"
-REPOS = ["awesome-cyber-skills","Windows-Security-Checks","proxy-scraper","joe-shenouda","Secure-Password-Generator","Interactive-Desktop-Environment","infinite-minecraft-html","IPTV-Viewer","clawdbot-moltbot-openclaw-detector","dots","TerraNova","Venice-API-Image-Generator2","cloudchef","joe-shenouda.github.io","osint-tools","pg-migration-skill"]
+REPOS = ["awesome-cyber-skills","Windows-Security-Checks","proxy-scraper","joe-shenouda","Secure-Password-Generator","Interactive-Desktop-Environment","infinite-minecraft-html","IPTV-Viewer","clawdbot-moltbot-openclaw-detector","dots","TerraNova","Venice-API-Image-Generator2","cloudchef","joe-shenouda.github.io","osint-tools","pg-migration-skill","agent-airlock"]
 LIVE = {
   "IPTV-Viewer": "https://joe-shenouda.github.io/IPTV-Viewer/",
   "cloudchef": "https://joe-shenouda.github.io/cloudchef/",
