@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T10:31:36Z",
+ "generated_at": "2026-12-18T11:38:07Z",
  "repos": [
   {
    "repo": "awesome-cyber-skills",
@@ -196,6 +196,17 @@
    "stars": 1,
    "latest_release": "v0.1.0",
    "workflow": "OpenSSF Scorecard",
+   "workflow_conclusion": "success",
+   "dependabot_open": null,
+   "live_status": null
+  },
+  {
+   "repo": "ferrohttp",
+   "description": "Blazing-fast native Rust + GPUI desktop API client, headless CLI test runner, and built-in stdio MCP server with plain-Git .http collections.",
+   "homepage": "",
+   "stars": 1,
+   "latest_release": "v0.1.0",
+   "workflow": "Dependabot auto-merge",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": null
