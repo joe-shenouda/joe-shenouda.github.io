@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T10:18:39Z",
+ "generated_at": "2026-12-18T10:31:36Z",
  "repos": [
   {
    "repo": "awesome-cyber-skills",
@@ -181,6 +181,17 @@
   {
    "repo": "agent-airlock",
    "description": "Local-first firewall, secret exfiltration guard, stdio MCP proxy, and hidden-git shadow time-machine for AI coding agents.",
+   "homepage": "",
+   "stars": 1,
+   "latest_release": "v0.1.0",
+   "workflow": "CI \u2014 Cross-Platform Tests & Zero-Network Gate",
+   "workflow_conclusion": "success",
+   "dependabot_open": null,
+   "live_status": null
+  },
+  {
+   "repo": "agent-ctxtop",
+   "description": "Local htop-style live token, context window, MCP schema bloat and cost X-Ray dashboard for AI coding agents.",
    "homepage": "",
    "stars": 1,
    "latest_release": "v0.1.0",
