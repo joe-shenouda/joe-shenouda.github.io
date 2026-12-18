@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T17:52:46Z",
+ "generated_at": "2026-12-18T18:09:00Z",
  "repos": [
   {
    "repo": "awesome-cyber-skills",
@@ -183,7 +183,7 @@
    "description": "Local-first firewall, secret exfiltration guard, stdio MCP proxy, and hidden-git shadow time-machine for AI coding agents.",
    "homepage": "",
    "stars": 1,
-   "latest_release": "v0.1.0",
+   "latest_release": "v0.1.1",
    "workflow": "CI \u2014 Cross-Platform Tests & Zero-Network Gate",
    "workflow_conclusion": "success",
    "dependabot_open": null,
@@ -194,7 +194,7 @@
    "description": "Local htop-style live token, context window, MCP schema bloat and cost X-Ray dashboard for AI coding agents.",
    "homepage": "",
    "stars": 1,
-   "latest_release": "v0.1.0",
+   "latest_release": "v0.1.1",
    "workflow": "CI \u2014 Cross-Platform Tests & Zero-Network Gate",
    "workflow_conclusion": "success",
    "dependabot_open": null,
@@ -217,18 +217,18 @@
    "homepage": "",
    "stars": 1,
    "latest_release": "v0.1.0",
-   "workflow": "OpenSSF Scorecard",
+   "workflow": "CI \u2014 Tests, Zero-Network Gate & Self-Check",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": null
   },
   {
    "repo": "diffscope",
-   "description": "Semantic, risk-first local PR and Git diff reviewer built for the AI-generated code era. Zero-dependency Python CLI: noise collapse, Python AST diffing, DS001-DS010 risk detectors, SARIF 2.1.0, and a 127.0.0.1 HTML reviewer.",
+   "description": "Semantic, risk-first local PR & Git diff reviewer for the AI era. Collapses noise, diffs Python ASTs, flags DS001-DS010 risks & SARIF.",
    "homepage": "",
    "stars": 1,
    "latest_release": "v0.1.0",
-   "workflow": "OpenSSF Scorecard",
+   "workflow": "CI \u2014 Tests, Zero-Network Gate & Dogfood PR Review",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": null
