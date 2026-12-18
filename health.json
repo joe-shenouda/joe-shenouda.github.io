@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T17:15:26Z",
+ "generated_at": "2026-12-18T17:38:07Z",
  "repos": [
   {
    "repo": "awesome-cyber-skills",
@@ -150,7 +150,7 @@
    "homepage": "https://joe-shenouda.github.io/",
    "stars": 1,
    "latest_release": "v1.1",
-   "workflow": "Live smoke tests",
+   "workflow": "Portfolio health",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": 200
@@ -206,7 +206,7 @@
    "homepage": "",
    "stars": 1,
    "latest_release": "v0.1.1",
-   "workflow": "Release Prebuilt Binaries",
+   "workflow": "CI \u2014 Core Tests, CLI & GPUI Desktop Build",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": null
@@ -215,7 +215,7 @@
    "repo": "cistep",
    "description": "Interactive local step-debugger, per-step Docker/Podman container snapshot cache, and lossless YAML auto-patcher for GitHub Actions workflows.",
    "homepage": "",
-   "stars": 0,
+   "stars": 1,
    "latest_release": "v0.1.0",
    "workflow": "OpenSSF Scorecard",
    "workflow_conclusion": "success",
@@ -226,7 +226,7 @@
    "repo": "diffscope",
    "description": "Semantic, risk-first local PR and Git diff reviewer built for the AI-generated code era. Zero-dependency Python CLI: noise collapse, Python AST diffing, DS001-DS010 risk detectors, SARIF 2.1.0, and a 127.0.0.1 HTML reviewer.",
    "homepage": "",
-   "stars": 0,
+   "stars": 1,
    "latest_release": "v0.1.0",
    "workflow": "OpenSSF Scorecard",
    "workflow_conclusion": "success",
