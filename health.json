@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T16:00:28Z",
+ "generated_at": "2026-12-18T10:18:39Z",
  "repos": [
   {
    "repo": "awesome-cyber-skills",
    "description": "Hands-on cybersecurity labs, vulnerable applications and cyber ranges for practicing offensive and defensive security skills",
    "homepage": "https://www.shenouda.nl",
-   "stars": 4863,
+   "stars": 4868,
    "latest_release": "16-12-2026",
    "workflow": "CI",
    "workflow_conclusion": "success",
@@ -177,6 +177,17 @@
    "dependabot_open": null,
    "live_status": null,
    "npm_version": "0.3.0"
+  },
+  {
+   "repo": "agent-airlock",
+   "description": "Local-first firewall, secret exfiltration guard, stdio MCP proxy, and hidden-git shadow time-machine for AI coding agents.",
+   "homepage": "",
+   "stars": 1,
+   "latest_release": "v0.1.0",
+   "workflow": "OpenSSF Scorecard",
+   "workflow_conclusion": "success",
+   "dependabot_open": null,
+   "live_status": null
   }
  ]
 }
