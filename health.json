@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T12:11:50Z",
+ "generated_at": "2026-12-19T13:06:36Z",
  "repos": [
   {
    "repo": "awesome-cyber-skills",
@@ -84,7 +84,7 @@
    "homepage": "https://joe-shenouda.github.io/IPTV-Viewer/",
    "stars": 1,
    "latest_release": "v1.1",
-   "workflow": "Dependabot auto-merge",
+   "workflow": "Deploy to GitHub Pages",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": 200
@@ -117,7 +117,7 @@
    "homepage": "https://joe-shenouda.github.io/TerraNova/",
    "stars": 1,
    "latest_release": "v0.2.0",
-   "workflow": "Dependabot auto-merge",
+   "workflow": "Deploy static demo to GitHub Pages",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": 200
@@ -150,7 +150,7 @@
    "homepage": "https://joe-shenouda.github.io/",
    "stars": 1,
    "latest_release": "v1.1",
-   "workflow": "Portfolio health",
+   "workflow": "Live smoke tests",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": 200
