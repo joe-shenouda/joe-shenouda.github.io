@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T18:09:00Z",
+ "generated_at": "2026-12-19T12:11:50Z",
  "repos": [
   {
    "repo": "awesome-cyber-skills",
    "description": "Hands-on cybersecurity labs, vulnerable applications and cyber ranges for practicing offensive and defensive security skills",
    "homepage": "https://www.shenouda.nl",
-   "stars": 4868,
+   "stars": 4869,
    "latest_release": "16-12-2026",
    "workflow": "CI",
    "workflow_conclusion": "success",
@@ -84,7 +84,7 @@
    "homepage": "https://joe-shenouda.github.io/IPTV-Viewer/",
    "stars": 1,
    "latest_release": "v1.1",
-   "workflow": "Deploy to GitHub Pages",
+   "workflow": "Dependabot auto-merge",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": 200
@@ -117,7 +117,7 @@
    "homepage": "https://joe-shenouda.github.io/TerraNova/",
    "stars": 1,
    "latest_release": "v0.2.0",
-   "workflow": "Deploy static demo to GitHub Pages",
+   "workflow": "Dependabot auto-merge",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": 200
