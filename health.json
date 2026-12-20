@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T12:09:21Z",
+ "generated_at": "2026-12-20T12:20:17Z",
  "repos": [
   {
    "repo": "awesome-cyber-skills",
@@ -239,7 +239,7 @@
    "homepage": "",
    "stars": 1,
    "latest_release": "v0.1.0",
-   "workflow": "OpenSSF Scorecard",
+   "workflow": "CI \u2014 Skill Validation, Tests & Zero-Network Gate",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": null
