@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-19T21:10:28Z",
+ "generated_at": "2026-12-20T11:20:14Z",
  "repos": [
   {
    "repo": "awesome-cyber-skills",
    "description": "Hands-on cybersecurity labs, vulnerable applications and cyber ranges for practicing offensive and defensive security skills",
    "homepage": "https://www.shenouda.nl",
-   "stars": 4871,
+   "stars": 4873,
    "latest_release": "19-12-2026",
    "workflow": "CI",
    "workflow_conclusion": "success",
@@ -51,7 +51,7 @@
    "homepage": "https://joe-shenouda.github.io/Secure-Password-Generator/",
    "stars": 3,
    "latest_release": "2.1",
-   "workflow": "Deploy web app to GitHub Pages",
+   "workflow": "Dependabot auto-merge",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": 200
@@ -159,7 +159,7 @@
    "repo": "osint-tools",
    "description": "Curated OSINT tools and resources for information gathering, cybersecurity, reverse searching, bug bounty, trust and safety, and red team operations.",
    "homepage": "https://joe-shenouda.github.io/osint-tools/",
-   "stars": 60,
+   "stars": 61,
    "latest_release": "1.3",
    "workflow": "Deploy catalogue to GitHub Pages",
    "workflow_conclusion": "success",
