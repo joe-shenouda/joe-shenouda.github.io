@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-20T21:08:56Z",
+ "generated_at": "2026-12-20T21:19:24Z",
  "repos": [
   {
    "repo": "awesome-cyber-skills",
    "description": "Hands-on cybersecurity labs, vulnerable applications and cyber ranges for practicing offensive and defensive security skills",
    "homepage": "https://www.shenouda.nl",
    "stars": 4873,
-   "latest_release": "20-12-2026",
+   "latest_release": "20-12-2026-2",
    "workflow": "CI",
    "workflow_conclusion": "success",
    "dependabot_open": null,
@@ -250,7 +250,7 @@
    "homepage": "",
    "stars": 1,
    "latest_release": "v0.1.1",
-   "workflow": "macOS GPUI Desktop Check",
+   "workflow": "CI \u2014 Core Tests, CLI & GPUI Desktop Check",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": null
