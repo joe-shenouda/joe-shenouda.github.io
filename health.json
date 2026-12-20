@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-20T11:20:14Z",
+ "generated_at": "2026-12-20T12:09:21Z",
  "repos": [
   {
    "repo": "awesome-cyber-skills",
    "description": "Hands-on cybersecurity labs, vulnerable applications and cyber ranges for practicing offensive and defensive security skills",
    "homepage": "https://www.shenouda.nl",
    "stars": 4873,
-   "latest_release": "19-12-2026",
+   "latest_release": "20-12-2026",
    "workflow": "CI",
    "workflow_conclusion": "success",
    "dependabot_open": null,
@@ -51,7 +51,7 @@
    "homepage": "https://joe-shenouda.github.io/Secure-Password-Generator/",
    "stars": 3,
    "latest_release": "2.1",
-   "workflow": "Dependabot auto-merge",
+   "workflow": "Deploy web app to GitHub Pages",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": 200
@@ -229,6 +229,17 @@
    "stars": 1,
    "latest_release": "v0.1.0",
    "workflow": "CI \u2014 Tests, Zero-Network Gate & Dogfood PR Review",
+   "workflow_conclusion": "success",
+   "dependabot_open": null,
+   "live_status": null
+  },
+  {
+   "repo": "defenderskills",
+   "description": "Defensive blue-team & DFIR Agent Skill suite (52 skills, 8 tracks) with a read-only offline forensic CLI and 6-tool stdio MCP server.",
+   "homepage": "",
+   "stars": 1,
+   "latest_release": "v0.1.0",
+   "workflow": "OpenSSF Scorecard",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": null
