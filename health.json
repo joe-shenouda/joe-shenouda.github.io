@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T12:20:17Z",
+ "generated_at": "2026-12-20T13:27:45Z",
  "repos": [
   {
    "repo": "awesome-cyber-skills",
@@ -150,7 +150,7 @@
    "homepage": "https://joe-shenouda.github.io/",
    "stars": 1,
    "latest_release": "v1.1",
-   "workflow": "Portfolio health",
+   "workflow": "Live smoke tests",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": 200
@@ -240,6 +240,17 @@
    "stars": 1,
    "latest_release": "v0.1.0",
    "workflow": "CI \u2014 Skill Validation, Tests & Zero-Network Gate",
+   "workflow_conclusion": "success",
+   "dependabot_open": null,
+   "live_status": null
+  },
+  {
+   "repo": "evtxlens",
+   "description": "Windows Event Viewer rebuilt natively in Rust + GPUI with a headless DFIR CLI, Sigma matcher, IOC defanger, process-tree builder, and workspace-confined MCP server.",
+   "homepage": "",
+   "stars": 1,
+   "latest_release": "v0.1.0",
+   "workflow": "CI \u2014 Core Tests, CLI & GPUI Desktop Check",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": null
