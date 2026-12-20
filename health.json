@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T20:02:33Z",
+ "generated_at": "2026-12-20T21:08:56Z",
  "repos": [
   {
    "repo": "awesome-cyber-skills",
@@ -216,7 +216,7 @@
    "description": "Interactive local step-debugger, per-step Docker/Podman container snapshot cache, and lossless YAML auto-patcher for GitHub Actions workflows.",
    "homepage": "",
    "stars": 1,
-   "latest_release": "v0.1.0",
+   "latest_release": "v0.1.1",
    "workflow": "CI \u2014 Tests, Zero-Network Gate & Self-Check",
    "workflow_conclusion": "success",
    "dependabot_open": null,
@@ -227,7 +227,7 @@
    "description": "Semantic, risk-first local PR & Git diff reviewer for the AI era. Collapses noise, diffs Python ASTs, flags DS001-DS010 risks & SARIF.",
    "homepage": "",
    "stars": 1,
-   "latest_release": "v0.1.0",
+   "latest_release": "v0.1.1",
    "workflow": "CI \u2014 Tests, Zero-Network Gate & Dogfood PR Review",
    "workflow_conclusion": "success",
    "dependabot_open": null,
@@ -239,18 +239,18 @@
    "homepage": "",
    "stars": 1,
    "latest_release": "v0.1.1",
-   "workflow": "CI \u2014 Skill Validation, Tests & Zero-Network Gate",
+   "workflow": "Publish to PyPI (OIDC Trusted Publishing)",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": null
   },
   {
    "repo": "evtxlens",
-   "description": "Windows Event Viewer rebuilt natively in Rust + GPUI with a headless DFIR CLI, Sigma matcher, IOC defanger, process-tree builder, and workspace-confined MCP server.",
+   "description": "Windows Event Viewer rebuilt in Rust + GPUI \u2014 sub-second .evtx triage, DFIR CLI, Sigma matcher, process trees & read-only MCP server.",
    "homepage": "",
    "stars": 1,
-   "latest_release": "v0.1.0",
-   "workflow": "OpenSSF Scorecard",
+   "latest_release": "v0.1.1",
+   "workflow": "macOS GPUI Desktop Check",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": null
