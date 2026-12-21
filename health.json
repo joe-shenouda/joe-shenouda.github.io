@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-21T11:46:40Z",
+ "generated_at": "2026-12-21T15:26:31Z",
  "repos": [
   {
    "repo": "awesome-cyber-skills",
    "description": "Hands-on cybersecurity labs, vulnerable applications and cyber ranges for practicing offensive and defensive security skills",
    "homepage": "https://www.shenouda.nl",
-   "stars": 4873,
+   "stars": 4874,
    "latest_release": "20-12-2026-2",
-   "workflow": "CI",
+   "workflow": "OpenSSF Scorecard",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": null
@@ -40,7 +40,7 @@
    "homepage": "https://joe-shenouda.github.io/",
    "stars": 4,
    "latest_release": "v1.1",
-   "workflow": "Update 3D contribution chart",
+   "workflow": "CI \u2014 Profile README Check",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": null
@@ -128,7 +128,7 @@
    "homepage": "https://joe-shenouda.github.io/Venice-API-Image-Generator2/",
    "stars": 1,
    "latest_release": "v1.1",
-   "workflow": "OpenSSF Scorecard",
+   "workflow": "CI",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": 200
@@ -150,7 +150,7 @@
    "homepage": "https://joe-shenouda.github.io/",
    "stars": 1,
    "latest_release": "v1.1",
-   "workflow": "CI \u2014 Portfolio Site Checks",
+   "workflow": "OpenSSF Scorecard",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": 200
@@ -169,7 +169,7 @@
   {
    "repo": "pg-migration-skill",
    "description": "Stop AI coding agents from shipping table-locking PostgreSQL migrations. Agent Skill + deterministic SQL analyzer + read-only MCP v2 server. 100% local.",
-   "homepage": "https://www.npmjs.com/package/pg-migration-skill-mcp",
+   "homepage": "https://www.shenouda.nl/pg-migration-skill/",
    "stars": 1,
    "latest_release": "v0.3.3",
    "workflow": "CI - Skill Spec, Evals & MCP Build",
@@ -181,7 +181,7 @@
   {
    "repo": "agent-airlock",
    "description": "Local-first firewall, secret exfiltration guard, stdio MCP proxy, and hidden-git shadow time-machine for AI coding agents.",
-   "homepage": "",
+   "homepage": "https://www.shenouda.nl/agent-airlock/",
    "stars": 1,
    "latest_release": "v0.1.2",
    "workflow": "CI \u2014 Cross-Platform Tests & Zero-Network Gate",
@@ -192,7 +192,7 @@
   {
    "repo": "agent-ctxtop",
    "description": "Local htop-style live token, context window, MCP schema bloat and cost X-Ray dashboard for AI coding agents.",
-   "homepage": "",
+   "homepage": "https://www.shenouda.nl/agent-ctxtop/",
    "stars": 1,
    "latest_release": "v0.1.2",
    "workflow": "CI \u2014 Cross-Platform Tests & Zero-Network Gate",
@@ -203,7 +203,7 @@
   {
    "repo": "ferrohttp",
    "description": "Blazing-fast native Rust + GPUI desktop API client, headless CLI test runner, and built-in stdio MCP server with plain-Git .http collections.",
-   "homepage": "",
+   "homepage": "https://www.shenouda.nl/ferrohttp/",
    "stars": 1,
    "latest_release": "v0.1.1",
    "workflow": "CI \u2014 Core Tests, CLI & GPUI Desktop Build",
@@ -214,7 +214,7 @@
   {
    "repo": "cistep",
    "description": "Interactive local step-debugger, per-step Docker/Podman container snapshot cache, and lossless YAML auto-patcher for GitHub Actions workflows.",
-   "homepage": "",
+   "homepage": "https://www.shenouda.nl/coding/",
    "stars": 1,
    "latest_release": "v0.1.1",
    "workflow": "CI \u2014 Tests, Zero-Network Gate & Self-Check",
@@ -225,7 +225,7 @@
   {
    "repo": "diffscope",
    "description": "Semantic, risk-first local PR & Git diff reviewer for the AI era. Collapses noise, diffs Python ASTs, flags DS001-DS010 risks & SARIF.",
-   "homepage": "",
+   "homepage": "https://www.shenouda.nl/diffscope/",
    "stars": 1,
    "latest_release": "v0.1.1",
    "workflow": "CI \u2014 Tests, Zero-Network Gate & Dogfood PR Review",
@@ -236,10 +236,10 @@
   {
    "repo": "defenderskills",
    "description": "Defensive blue-team & DFIR Agent Skill suite (52 skills, 8 tracks) with a read-only offline forensic CLI and 6-tool stdio MCP server.",
-   "homepage": "",
+   "homepage": "https://www.shenouda.nl/defenderskills/",
    "stars": 1,
-   "latest_release": "v0.1.1",
-   "workflow": "Publish to PyPI (OIDC Trusted Publishing)",
+   "latest_release": "v0.1.3",
+   "workflow": "CI \u2014 Skill Validation, Tests & Zero-Network Gate",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": null
@@ -247,9 +247,9 @@
   {
    "repo": "evtxlens",
    "description": "Windows Event Viewer rebuilt in Rust + GPUI \u2014 sub-second .evtx triage, DFIR CLI, Sigma matcher, process trees & read-only MCP server.",
-   "homepage": "",
+   "homepage": "https://www.shenouda.nl/evtxlens/",
    "stars": 1,
-   "latest_release": "v0.1.1",
+   "latest_release": "v0.1.2",
    "workflow": "CI \u2014 Core Tests, CLI & GPUI Desktop Check",
    "workflow_conclusion": "success",
    "dependabot_open": null,
@@ -258,7 +258,7 @@
   {
    "repo": "kestrelvault",
    "description": "KestrelVault: 510-rule detection catalog for Microsoft Sentinel and Microsoft Defender XDR with KQLAnalyzer validation, fixtures, compilers, Bicep, SOAR playbooks and CI/CD.",
-   "homepage": "",
+   "homepage": "https://www.shenouda.nl/kestrelvault/",
    "stars": 1,
    "latest_release": "v1.0.0",
    "workflow": "CI \u2014 KestrelVault Validation",
