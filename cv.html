@@ -20,7 +20,7 @@
   p, li { font-size: 10pt; color: #1e293b; }
   ul { padding-left: 17px; display: grid; gap: 3px; }
   .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 5px 28px; }
-  .item { margin-bottom: 7px; }
+  .item { margin-bottom: 7px; break-inside: avoid; page-break-inside: avoid; }
   .item b { color: #0f172a; }
   .tags { color: #475569; font-size: 9pt; }
   .two { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
@@ -60,15 +60,22 @@
     </div>
 
     <h2>Selected open-source projects</h2>
-    <div class="item"><b>IPTV-Viewer</b> - browser IPTV player: HLS.js with native fallback, grouped channel navigation, XMLTV programme guide, favourites and recently watched, installable PWA with offline shell and HTTPS relay. <span class="tags">TypeScript, Vite, HLS.js, 20 tests, GitHub Actions.</span></div>
+    <div class="item"><b>Awesome Cyber Skills</b> - 4.8k-star awesome list of hands-on cybersecurity labs, vulnerable applications and cyber ranges, with awesome-lint CI, weekly link checks and contributor templates.</div>
+    <div class="item"><b>KestrelVault</b> - 510 validated KQL detection rules for Microsoft Sentinel and Defender XDR with paired positive and negative fixtures, KQLAnalyzer validation, Bicep modules, SOAR playbooks and CI/CD. <span class="tags">KQL, Microsoft Sentinel, Defender XDR, Bicep, Python.</span></div>
+    <div class="item"><b>OSINT Tools</b> - searchable catalogue of 1,991 OSINT resources across 121 sections and 13 domains with a static searchable site, weekly automated link checks and issue reporting. <span class="tags">JavaScript, GitHub Actions.</span></div>
+    <div class="item"><b>Windows Security Checks</b> - PowerShell Windows 11 posture audit (Secure Boot, VBS, Credential Guard, TPM, Defender, ASR, firewall, LAPS and more) with -Fix / -WhatIf remediation preview, history diffs, CSV export and Pester tests. <span class="tags">PowerShell, Pester.</span></div>
+    <div class="item"><b>evtxlens</b> - Windows Event Viewer rebuilt natively in Rust and GPUI, with a read-only DFIR CLI, Sigma matcher, process-tree builder, IOC defanger and workspace-confined MCP server. <span class="tags">Rust, GPUI, DFIR, MCP.</span></div>
+    <div class="item"><b>defenderskills</b> - 52 defensive blue-team and DFIR Agent Skills across 8 tracks, with a read-only offline forensic CLI and a 6-tool stdio MCP server, published on PyPI. <span class="tags">Python, Agent Skills, MCP.</span></div>
+    <div class="item"><b>agent-airlock</b> - local-first agent firewall, secret exfiltration guard, stdio MCP proxy and shell-safe undo for Claude Code and Codex CLI, published on PyPI. <span class="tags">Python, MCP, PyPI.</span></div>
+    <div class="item"><b>diffscope</b> - zero-dependency risk-first local PR and Git diff reviewer (DS001-DS010) with text, Markdown, JSON, SARIF and local HTML output, published on PyPI. <span class="tags">Python, SARIF, CI.</span></div>
+    <div class="item"><b>ferrohttp</b> - native Rust and GPUI desktop API client, headless CI assertion runner and stdio MCP server that stores requests as plain Git-tracked .http files. <span class="tags">Rust, GPUI, MCP.</span></div>
+    <div class="item"><b>agent-ctxtop &amp; cistep</b> - developer and agent tooling: an htop-style context, token and cost monitor for AI coding agents, and an interactive GitHub Actions step-debugger with Docker/Podman snapshot caching and lossless YAML patching. <span class="tags">Python, PyPI, GitHub Actions.</span></div>
+    <div class="item"><b>IPTV-Viewer</b> - browser IPTV player: HLS.js with native fallback, grouped channel navigation, XMLTV programme guide, favourites and HTTPS relay. <span class="tags">TypeScript, Vite, HLS.js, PWA.</span></div>
     <div class="item"><b>CloudChef</b> - zero-dependency client-side log analysis console for AWS CloudTrail, AWS GuardDuty, VPC Flow Logs, Okta, Azure Activity and GCP Audit logs, with MITRE ATT&amp;CK mapping, saved cases and case-report export. <span class="tags">JavaScript, Web Worker.</span></div>
     <div class="item"><b>TerraNova</b> - geospatial intelligence MVP: Next.js and Fastify monorepo with a Cesium globe, live Open-Meteo geocoding and weather, USGS earthquake layer and click-to-pin reverse geocoding. <span class="tags">TypeScript, Next.js, Fastify, static GitHub Pages demo.</span></div>
-    <div class="item"><b>OSINT Tools</b> - curated catalogue of 1,100+ OSINT resources across 72 categories with a searchable static site, weekly automated link checks and issue reporting. <span class="tags">JavaScript, GitHub Actions.</span></div>
-    <div class="item"><b>Awesome Cyber Skills</b> - 4.8k-star awesome list of hands-on cybersecurity labs and vulnerable environments, with awesome-lint CI, weekly link checks and contributor templates.</div>
-    <div class="item"><b>Windows-Security-Checks</b> - PowerShell Windows 11 posture audit (Secure Boot, VBS, Credential Guard, TPM, Defender, ASR, firewall, LAPS, TLS, local admins and more) with scoring, history diffs, remediation preview and Pester tests. <span class="tags">PowerShell, 27 checks.</span></div>
-    <div class="item"><b>Secure-Password-Generator</b> - Python CLI/GUI and WebCrypto browser PWA for strong passwords and EFF passphrases with a strength meter and opt-in HIBP k-anonymity breach check.</div>
-    <div class="item"><b>ProxyScraper &amp; OpenClaw Detector</b> - async Python proxy collector/validator with a live dashboard, and a PowerShell scanner for exposed OpenClaw/MoltBot AI agents on port 18789.</div>
-    <p class="tags" style="margin-top:6px">Full portfolio of 15 repositories: <a href="https://github.com/joe-shenouda">github.com/joe-shenouda</a></p>
+    <div class="item"><b>pg-migration-skill</b> - Agent Skill, MCP server and GitHub Marketplace Action that catches table-locking PostgreSQL migrations and auto-rewrites them safely (PG001-PG015). <span class="tags">Node.js, PostgreSQL, MCP, GitHub Action.</span></div>
+    <div class="item"><b>Secure Password Generator, ProxyScraper &amp; OpenClaw Detector</b> - Python CLI/GUI and WebCrypto PWA for strong passwords and EFF passphrases; async proxy collector and validator with a live dashboard; PowerShell scanner for exposed OpenClaw, MoltBot and ClawdBot agents on port 18789. <span class="tags">Python, PowerShell, PWA.</span></div>
+    <p class="tags" style="margin-top:6px">Full portfolio of 24 repositories, including 5 PyPI packages and an npm package: <a href="https://github.com/joe-shenouda">github.com/joe-shenouda</a></p>
 
     <h2>Experience highlights</h2>
     <ul>
