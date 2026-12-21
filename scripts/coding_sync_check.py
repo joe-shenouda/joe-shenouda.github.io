@@ -11,6 +11,7 @@ Hard drift (exit 1):
   - a stats-bar claim is no longer true (stars/forks floor violated, live demo count, PyPI count, npm count)
   - expected PyPI/npm package badge or link missing, or an unexpected package claim
   - a live demo repo from health.json has no live link on its page card
+  - a repository card lacks its Website link to the shenouda.nl project page (SITE_PAGES), or that link is dead
   - a PyPI/npm/live link on the page is dead
 
 Soft drift (reported; exit 1 only with --strict):
@@ -49,6 +50,31 @@ NPM_PACKAGES = {"pg-migration-skill": "pg-migration-skill-mcp"}
 # awesome-* lists forked to open PRs) are not maintained projects and stay off the page;
 # osint-tools is fork-flagged on GitHub but is a maintained flagship, so it is included.
 MAINTAINED_FORKS = {"osint-tools"}
+# Project pages on shenouda.nl that every /coding/ repository card should link to (the "Website" link).
+SITE_PAGES = {
+    "agent-airlock": "https://www.shenouda.nl/agent-airlock/",
+    "agent-ctxtop": "https://www.shenouda.nl/agent-ctxtop/",
+    "cistep": "https://www.shenouda.nl/cistep/",
+    "defenderskills": "https://www.shenouda.nl/defenderskills/",
+    "diffscope": "https://www.shenouda.nl/diffscope/",
+    "evtxlens": "https://www.shenouda.nl/evtxlens/",
+    "ferrohttp": "https://www.shenouda.nl/ferrohttp/",
+    "kestrelvault": "https://www.shenouda.nl/kestrelvault/",
+    "pg-migration-skill": "https://www.shenouda.nl/pg-migration-skill/",
+    "cloudchef": "https://www.shenouda.nl/cloudchef/",
+    "clawdbot-moltbot-openclaw-detector": "https://www.shenouda.nl/clawdbot-moltbot-openclaw-detector/",
+    "Windows-Security-Checks": "https://www.shenouda.nl/windows-security-checks/",
+    "awesome-cyber-skills": "https://www.shenouda.nl/awesome-cyber-skills/",
+    "osint-tools": "https://www.shenouda.nl/osint-tools/",
+    "Interactive-Desktop-Environment": "https://www.shenouda.nl/interactive-desktop-environment/",
+    "IPTV-Viewer": "https://www.shenouda.nl/iptv-viewer/",
+    "TerraNova": "https://www.shenouda.nl/terranova/",
+    "Venice-API-Image-Generator2": "https://www.shenouda.nl/venice-api-image-generator2/",
+    "dots": "https://www.shenouda.nl/dots/",
+    "infinite-minecraft-html": "https://www.shenouda.nl/infinite-minecraft-html/",
+    "Secure-Password-Generator": "https://www.shenouda.nl/secure-password-generator/",
+    "proxy-scraper": "https://www.shenouda.nl/proxy-scraper/",
+}
 
 
 def norm(text):
@@ -142,7 +168,7 @@ def parse_page(doc):
             "title": htmllib.unescape(hm.group(2)).strip(),
             "cat": catm.group(1) if catm else "",
             "stars": None, "forks": None, "language": None, "license": None,
-            "pkgs": [], "pypi": [], "npm": [], "live": [], "github": False,
+            "pkgs": [], "pypi": [], "npm": [], "live": [], "site": [], "github": False,
             "demo_label": None, "is_fork_chip": False, "desc": None,
         }
         sm = re.search(r'<span class="stars" title="[\d,]+ GitHub stars">.*?</svg>([\d,]+)</span>', blk, re.S)
@@ -180,6 +206,8 @@ def parse_page(doc):
                         card["pypi"].append(pm.group(1))
                 elif "npmjs.com/package/" in href:
                     card["npm"].append(href.rstrip("/").split("/package/")[-1])
+                elif href.startswith("https://www.shenouda.nl/") and "/coding" not in href:
+                    card["site"].append(href)
                 else:
                     card["live"].append(href)
         cards[hm.group(1)] = card
@@ -372,6 +400,14 @@ def check(page, live, health_live, today, max_age_days, skip_links):
         if repo not in NPM_PACKAGES:
             hard.append("page claims an npm package for %s, which is not in the npm package list" % repo)
 
+    # repo websites on shenouda.nl: every maintained project card links to its own page
+    for repo, url in sorted(SITE_PAGES.items()):
+        card = cards.get(repo)
+        if card is None:
+            hard.append("repo %s with a project page is not on the page" % repo)
+        elif url not in card["site"]:
+            hard.append("page card for %s lacks the Website link to %s" % (repo, url))
+
     # quick paths: the top-starred repos should be featured
     quick = page["quick_paths"]
     for repo in quick:
@@ -447,6 +483,13 @@ def check(page, live, health_live, today, max_age_days, skip_links):
                 status, _ = http_get(url, timeout=45, accept="text/html")
                 if status != 200:
                     hard.append("live link for %s is not 200: %s -> HTTP %s" % (repo, url, status))
+            for url in card["site"]:
+                if url in checked:
+                    continue
+                checked.add(url)
+                status, _ = http_get(url, timeout=45, accept="text/html")
+                if status != 200:
+                    hard.append("website link for %s is not 200: %s -> HTTP %s" % (repo, url, status))
 
     return hard, soft
 
@@ -511,8 +554,9 @@ def main():
         len(health_live) if health_live is not None else "unavailable"))
     if excluded:
         print("maintained scope: %d repos (excluded contribution forks: %s)" % (len(live), ", ".join(excluded)))
-    print("repos on page: %d; live links: %d; PyPI links: %d; npm links: %d" % (
+    print("repos on page: %d; live links: %d; website links: %d; PyPI links: %d; npm links: %d" % (
         len(page["cards"]), sum(1 for c in page["cards"].values() if c["live"]),
+        sum(1 for c in page["cards"].values() if c["site"]),
         sum(1 for c in page["cards"].values() if c["pypi"]), sum(1 for c in page["cards"].values() if c["npm"])))
     if hard:
         print("HARD DRIFT (%d) - page out of sync, regenerate it:" % len(hard))
