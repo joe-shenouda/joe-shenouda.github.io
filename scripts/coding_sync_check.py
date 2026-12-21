@@ -29,6 +29,7 @@ import re
 import shutil
 import subprocess
 import sys
+import time
 
 PAGE_URL = "https://www.shenouda.nl/coding/"
 HEALTH_URL = "https://joe-shenouda.github.io/health.json"
@@ -75,11 +76,20 @@ def get_token():
     return None
 
 
-def http_get(url, token=None, timeout=45, accept="application/vnd.github+json"):
+BROWSER_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+
+
+def http_get(url, token=None, timeout=45, accept="application/vnd.github+json", browser=False):
     cmd = [curl_bin(), "-sS", "-L", "--compressed", "--max-time", str(timeout), "-w", "\n%{http_code}", "-K", "-"]
     if sys.platform == "win32":
         cmd.insert(1, "--ssl-no-revoke")
-    cfg = 'header = "User-Agent: joe-coding-sync"\nheader = "Accept: %s"\n' % accept
+    if browser:
+        # shenouda.nl sits behind Cloudflare, which answers plain curl clients from datacenter IPs with 429
+        cfg = ('header = "User-Agent: %s"\n' % BROWSER_UA +
+               'header = "Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"\n' +
+               'header = "Accept-Language: en-US,en;q=0.9"\n')
+    else:
+        cfg = 'header = "User-Agent: joe-coding-sync"\nheader = "Accept: %s"\n' % accept
     if token and url.startswith(API):
         cfg += 'header = "Authorization: Bearer %s"\n' % token
     try:
@@ -454,7 +464,15 @@ def main():
             return 2
         source = args.page
     else:
-        status, doc = http_get(PAGE_URL, timeout=60, accept="text/html")
+        status, doc = 0, ""
+        for attempt in range(3):
+            status, doc = http_get(PAGE_URL, timeout=60, browser=True)
+            if status == 200 and "<html" in doc.lower():
+                break
+            if status in (429, 500, 502, 503, 504) and attempt < 2:
+                time.sleep(6 + 9 * attempt)
+                continue
+            break
         if status != 200 or "<html" not in doc.lower():
             print("ERROR: could not fetch %s (HTTP %s)" % (PAGE_URL, status))
             return 2
