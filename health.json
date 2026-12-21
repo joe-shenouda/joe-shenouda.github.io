@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T09:11:43Z",
+ "generated_at": "2026-12-21T11:03:58Z",
  "repos": [
   {
    "repo": "awesome-cyber-skills",
@@ -18,7 +18,7 @@
    "homepage": "https://joe-shenouda.github.io/Windows-Security-Checks/",
    "stars": 29,
    "latest_release": "v3.0.0",
-   "workflow": "Dependabot auto-merge",
+   "workflow": "OpenSSF Scorecard",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": 200
@@ -29,7 +29,7 @@
    "homepage": "https://joe-shenouda.github.io/proxy-scraper/",
    "stars": 6,
    "latest_release": "2.1",
-   "workflow": "Tests",
+   "workflow": "OpenSSF Scorecard",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": 200
@@ -40,7 +40,7 @@
    "homepage": "https://joe-shenouda.github.io/",
    "stars": 4,
    "latest_release": "v1.1",
-   "workflow": "OpenSSF Scorecard",
+   "workflow": "CI \u2014 Profile README Check",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": null
@@ -51,7 +51,7 @@
    "homepage": "https://joe-shenouda.github.io/Secure-Password-Generator/",
    "stars": 3,
    "latest_release": "2.1",
-   "workflow": "Deploy web app to GitHub Pages",
+   "workflow": "OpenSSF Scorecard",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": 200
@@ -73,7 +73,7 @@
    "homepage": "https://joe-shenouda.github.io/infinite-minecraft-html/",
    "stars": 2,
    "latest_release": "v1.1",
-   "workflow": "Dependabot auto-merge",
+   "workflow": "OpenSSF Scorecard",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": 200
@@ -84,7 +84,7 @@
    "homepage": "https://joe-shenouda.github.io/IPTV-Viewer/",
    "stars": 1,
    "latest_release": "v1.1",
-   "workflow": "Deploy to GitHub Pages",
+   "workflow": "OpenSSF Scorecard",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": 200
@@ -95,7 +95,7 @@
    "homepage": "https://www.shenouda.nl",
    "stars": 1,
    "latest_release": "v1.2.0",
-   "workflow": "Validate",
+   "workflow": "OpenSSF Scorecard",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": null
@@ -106,7 +106,7 @@
    "homepage": "https://joe-shenouda.github.io/dots/",
    "stars": 1,
    "latest_release": "v1.1",
-   "workflow": "CI",
+   "workflow": "OpenSSF Scorecard",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": 200
@@ -117,7 +117,7 @@
    "homepage": "https://joe-shenouda.github.io/TerraNova/",
    "stars": 1,
    "latest_release": "v0.2.0",
-   "workflow": "Deploy static demo to GitHub Pages",
+   "workflow": "OpenSSF Scorecard",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": 200
@@ -128,7 +128,7 @@
    "homepage": "https://joe-shenouda.github.io/Venice-API-Image-Generator2/",
    "stars": 1,
    "latest_release": "v1.1",
-   "workflow": "CI",
+   "workflow": "OpenSSF Scorecard",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": 200
@@ -139,7 +139,7 @@
    "homepage": "https://joe-shenouda.github.io/cloudchef/",
    "stars": 1,
    "latest_release": "v4",
-   "workflow": "CI",
+   "workflow": "OpenSSF Scorecard",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": 200
@@ -150,7 +150,7 @@
    "homepage": "https://joe-shenouda.github.io/",
    "stars": 1,
    "latest_release": "v1.1",
-   "workflow": "Portfolio health",
+   "workflow": "CI \u2014 Portfolio Site Checks",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": 200
@@ -161,7 +161,7 @@
    "homepage": "https://joe-shenouda.github.io/osint-tools/",
    "stars": 61,
    "latest_release": "1.3",
-   "workflow": "Deploy catalogue to GitHub Pages",
+   "workflow": "OpenSSF Scorecard",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": 200
@@ -251,6 +251,17 @@
    "stars": 1,
    "latest_release": "v0.1.1",
    "workflow": "CI \u2014 Core Tests, CLI & GPUI Desktop Check",
+   "workflow_conclusion": "success",
+   "dependabot_open": null,
+   "live_status": null
+  },
+  {
+   "repo": "kestrelvault",
+   "description": "KestrelVault: 510-rule detection catalog for Microsoft Sentinel and Microsoft Defender XDR with KQLAnalyzer validation, fixtures, compilers, Bicep, SOAR playbooks and CI/CD.",
+   "homepage": "",
+   "stars": 1,
+   "latest_release": "v1.0.0",
+   "workflow": "CI \u2014 KestrelVault Validation",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": null
