@@ -28,11 +28,21 @@ window.APP_I18N = {
  "Case studies": "Casestudies",
  "How I built the flagship tools - architecture, trade-offs and verification.": "Hoe ik de belangrijkste tools bouwde - architectuur, afwegingen en verificatie.",
  "Live status": "Live status",
- "Health of all 15 public repositories, refreshed daily from GitHub Actions.": "Status van alle 15 openbare repositories, dagelijks bijgewerkt via GitHub Actions.",
+ "Health of all 24 public repositories, refreshed daily from GitHub Actions.": "Status van alle 24 openbare repositories, dagelijks bijgewerkt via GitHub Actions.",
  "Read case study": "Lees casestudy",
  "Repository health is loading...": "Repositorystatus wordt geladen...",
  "Refresh": "Vernieuwen",
- "Privacy-Friendly": "Privacyvriendelijk"
+ "Privacy-Friendly": "Privacyvriendelijk",
+ "Security Tooling & Packages": "Beveiligingstools & pakketten",
+ "Blue-team, DFIR and agent-security tools - CLI, desktop and MCP, shipped with tests, releases and packages.": "Blue-team-, DFIR- en agent-beveiligingstools - CLI, desktop en MCP, geleverd met tests, releases en pakketten.",
+ "Public repositories": "Openbare repositories",
+ "PyPI & npm packages": "PyPI- & npm-pakketten",
+ "Live browser apps & demos": "Live browser-apps & demo's",
+ "OSINT tools catalogued": "OSINT-tools gecatalogiseerd",
+ "Awesome Cyber Skills": "Awesome Cyber Skills",
+ "Release": "Release",
+ "Releases": "Releases",
+ "All 24 repositories": "Alle 24 repositories"
 };
 (function () {
   "use strict";
