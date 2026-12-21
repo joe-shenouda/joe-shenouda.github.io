@@ -45,6 +45,10 @@ PYPI_PACKAGES = {
     "defenderskills": "defenderskills",
 }
 NPM_PACKAGES = {"pg-migration-skill": "pg-migration-skill-mcp"}
+# The page lists the maintained repositories. Upstream contribution forks (for example the
+# awesome-* lists forked to open PRs) are not maintained projects and stay off the page;
+# osint-tools is fork-flagged on GitHub but is a maintained flagship, so it is included.
+MAINTAINED_FORKS = {"osint-tools"}
 
 
 def norm(text):
@@ -483,7 +487,8 @@ def main():
     if err:
         print("ERROR: " + err)
         return 2
-    live = {r["name"]: r for r in repos}
+    excluded = sorted(r["name"] for r in repos if r.get("fork") and r["name"] not in MAINTAINED_FORKS)
+    live = {r["name"]: r for r in repos if (not r.get("fork")) or r["name"] in MAINTAINED_FORKS}
 
     health_live = None
     status, hbody = http_get(HEALTH_URL, timeout=45, accept="application/json")
@@ -504,6 +509,8 @@ def main():
     print("page: last updated %s, snapshot %s; live: %d public repos, %d stars, %d forks; health live demos: %s" % (
         upd, snap, len(live), sum(r["stargazers_count"] for r in live.values()), sum(r["forks_count"] for r in live.values()),
         len(health_live) if health_live is not None else "unavailable"))
+    if excluded:
+        print("maintained scope: %d repos (excluded contribution forks: %s)" % (len(live), ", ".join(excluded)))
     print("repos on page: %d; live links: %d; PyPI links: %d; npm links: %d" % (
         len(page["cards"]), sum(1 for c in page["cards"].values() if c["live"]),
         sum(1 for c in page["cards"].values() if c["pypi"]), sum(1 for c in page["cards"].values() if c["npm"])))
