@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T21:19:24Z",
+ "generated_at": "2026-12-21T09:11:43Z",
  "repos": [
   {
    "repo": "awesome-cyber-skills",
@@ -18,7 +18,7 @@
    "homepage": "https://joe-shenouda.github.io/Windows-Security-Checks/",
    "stars": 29,
    "latest_release": "v3.0.0",
-   "workflow": "Deploy docs to GitHub Pages",
+   "workflow": "Dependabot auto-merge",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": 200
