@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T15:26:31Z",
+ "generated_at": "2026-12-21T15:35:29Z",
  "repos": [
   {
    "repo": "awesome-cyber-skills",
@@ -150,7 +150,7 @@
    "homepage": "https://joe-shenouda.github.io/",
    "stars": 1,
    "latest_release": "v1.1",
-   "workflow": "OpenSSF Scorecard",
+   "workflow": "Coding page sync",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": 200
@@ -239,7 +239,7 @@
    "homepage": "https://www.shenouda.nl/defenderskills/",
    "stars": 1,
    "latest_release": "v0.1.3",
-   "workflow": "CI \u2014 Skill Validation, Tests & Zero-Network Gate",
+   "workflow": "Publish to MCP Registry",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": null
