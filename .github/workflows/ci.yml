@@ -1,0 +1,53 @@
+name: CI — Portfolio Site Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Validate portfolio site
+        run: |
+          python3 - <<'PY'
+          import json
+          import re
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+          root = Path(".")
+          skip = ("http://", "https://", "//", "#", "mailto:", "data:", "javascript:", "tel:", "about:")
+          pages = [root / "index.html", root / "cv.html", root / "404.html"] + sorted((root / "case-studies").glob("*.html"))
+          assert all(p.exists() for p in pages), "missing HTML pages"
+          for extra in ["i18n.js", "cv.pdf", "sitemap.xml", "health.json"]:
+              assert (root / extra).exists(), f"missing {extra}"
+          missing = []
+          for page in pages:
+              text = page.read_text(encoding="utf-8")
+              refs = re.findall(r'(?:src|href)="([^"]+)"', text) + re.findall(r"(?:src|href)='([^']+)'", text)
+              for ref in refs:
+                  if not ref.strip() or ref.strip().lower().startswith(skip):
+                      continue
+                  target = ref.split("#")[0].split("?")[0]
+                  if not target:
+                      continue
+                  base = root if target.startswith("/") else page.parent
+                  if not (base / target.lstrip("/")).resolve().exists():
+                      missing.append(f"{page}: {ref}")
+          assert not missing, "missing local references: " + "; ".join(missing[:10])
+          ET.parse("sitemap.xml")
+          health = json.loads((root / "health.json").read_text(encoding="utf-8"))
+          assert health.get("generated_at") and isinstance(health.get("repos"), list) and health["repos"], "health.json invalid"
+          print(f"portfolio OK: {len(pages)} pages, sitemap valid, health.json has {len(health['repos'])} repos")
+          PY
+
