@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-23T12:29:56Z",
+ "generated_at": "2026-12-23T13:51:39Z",
  "repos": [
   {
    "repo": "awesome-cyber-skills",
    "description": "Hands-on cybersecurity labs, vulnerable applications and cyber ranges for practicing offensive and defensive security skills",
    "homepage": "https://www.shenouda.nl/awesome-cyber-skills/",
-   "stars": 4881,
+   "stars": 4882,
    "latest_release": "20-12-2026-2",
    "workflow": "CI",
    "workflow_conclusion": "success",
@@ -150,7 +150,7 @@
    "homepage": "https://joe-shenouda.github.io/",
    "stars": 1,
    "latest_release": "v1.1",
-   "workflow": "Coding page sync",
+   "workflow": "Portfolio health",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": 200
@@ -260,7 +260,7 @@
    "description": "KestrelVault: 510-rule detection catalog for Microsoft Sentinel and Microsoft Defender XDR with KQLAnalyzer validation, fixtures, compilers, Bicep, SOAR playbooks and CI/CD.",
    "homepage": "https://www.shenouda.nl/kestrelvault/",
    "stars": 1,
-   "latest_release": "v1.0.0",
+   "latest_release": "v1.1.0",
    "workflow": "CI \u2014 KestrelVault Validation",
    "workflow_conclusion": "success",
    "dependabot_open": null,
