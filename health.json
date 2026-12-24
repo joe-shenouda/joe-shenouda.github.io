@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T11:22:00Z",
+ "generated_at": "2026-12-24T13:55:44Z",
  "repos": [
   {
    "repo": "awesome-cyber-skills",
@@ -150,7 +150,7 @@
    "homepage": "https://joe-shenouda.github.io/",
    "stars": 1,
    "latest_release": "v1.1",
-   "workflow": "Coding page sync",
+   "workflow": "Portfolio health",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": 200
@@ -235,7 +235,7 @@
   },
   {
    "repo": "defenderskills",
-   "description": "Defensive blue-team & DFIR Agent Skill suite (52 skills, 8 tracks) with a read-only offline forensic CLI and 6-tool stdio MCP server.",
+   "description": "Defensive blue-team & DFIR Agent Skill suite (53 skills, 8 tracks) with a read-only offline forensic CLI and 6-tool stdio MCP server.",
    "homepage": "https://www.shenouda.nl/defenderskills/",
    "stars": 1,
    "latest_release": "v0.1.3",
