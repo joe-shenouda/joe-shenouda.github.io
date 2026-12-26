@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-26T00:44:08Z",
+ "generated_at": "2026-12-26T13:06:26Z",
  "repos": [
   {
    "repo": "awesome-cyber-skills",
    "description": "Hands-on cybersecurity labs, vulnerable applications and cyber ranges for practicing offensive and defensive security skills",
    "homepage": "https://www.shenouda.nl/awesome-cyber-skills/",
-   "stars": 4891,
+   "stars": 4892,
    "latest_release": "20-12-2026-2",
    "workflow": "CI",
    "workflow_conclusion": "success",
@@ -40,7 +40,7 @@
    "homepage": "https://joe-shenouda.github.io/",
    "stars": 4,
    "latest_release": "v1.1",
-   "workflow": "Update 3D contribution chart",
+   "workflow": "Generate contribution snake",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": null
@@ -85,7 +85,7 @@
    "stars": 1,
    "latest_release": "v1.1",
    "workflow": "CI \u2014 Tests & Build",
-   "workflow_conclusion": "success",
+   "workflow_conclusion": "failure",
    "dependabot_open": null,
    "live_status": 200
   },
@@ -150,7 +150,7 @@
    "homepage": "https://joe-shenouda.github.io/",
    "stars": 1,
    "latest_release": "v1.1",
-   "workflow": "Coding page sync",
+   "workflow": "Live smoke tests",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "live_status": 200
