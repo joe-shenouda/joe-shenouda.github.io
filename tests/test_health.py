@@ -45,6 +45,15 @@ class TestHealthScript(unittest.TestCase):
         for slug in expected:
             self.assertEqual(health.LIVE.get(slug), f"https://www.shenouda.nl/{slug}/")
 
+    def test_live_demo_set_matches_the_twelve_coding_page_demos(self) -> None:
+        expected = {
+            "cloudchef", "Windows-Security-Checks", "osint-tools", "Interactive-Desktop-Environment",
+            "IPTV-Viewer", "TerraNova", "Venice-API-Image-Generator2", "dots",
+            "infinite-minecraft-html", "Secure-Password-Generator", "proxy-scraper", "joe-shenouda.github.io",
+        }
+        self.assertEqual(health.LIVE_DEMOS, expected)
+        self.assertNotIn("kestrelvault", health.LIVE_DEMOS)
+
     def test_markdown_digest_surfaces_forbidden_alerts_cleanly(self) -> None:
         md, problems = health.build_markdown_digest(
             [

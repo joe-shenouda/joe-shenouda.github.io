@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Smoke-test every live GitHub Pages app in a real browser."""
-import os, sys
+import os, re, sys
+from urllib.parse import urlparse
 from playwright.sync_api import sync_playwright
 
 TARGETS = [
@@ -17,6 +18,21 @@ TARGETS = [
     ("Interactive-Desktop-Environment", "https://www.shenouda.nl/interactive-desktop-environment/cyberos/", "CyberOS", "body"),
     ("infinite-minecraft-html", "https://www.shenouda.nl/infinite-minecraft-html/play/", "Infinite Minecraft", "canvas"),
 ]
+
+ANALYTICS_HOSTS = {"www.googletagmanager.com", "static.cloudflareinsights.com"}
+
+
+def ignored_console_error(err):
+    low = err.lower()
+    if "favicon" in low or "404" in err or "failed to load resource" in low:
+        return True
+    # Cloudflare injects GTM/Web Analytics into shenouda.nl; strict page CSPs block them without affecting the app.
+    if "content security policy" in low:
+        match = re.search(r"loading the script '([^']+)'", low)
+        if match and urlparse(match.group(1)).hostname in ANALYTICS_HOSTS:
+            return True
+    return False
+
 
 def main():
     exe = os.environ.get("SMOKE_EXECUTABLE") or None
@@ -36,7 +52,7 @@ def main():
                 found = page.locator(selector).count() > 0
                 ok = title_part.lower() in title.lower() and found
                 # ignore favicon 404 noise
-                real_errors = [e for e in errors if "favicon" not in e.lower() and "404" not in e and "Failed to load resource" not in e]
+                real_errors = [e for e in errors if not ignored_console_error(e)]
                 if not ok or real_errors:
                     failed.append((name, title[:60], found, real_errors[:3]))
                 print(("OK  " if ok and not real_errors else "FAIL"), name, "|", title[:60], "| selector:", found, ("| errors: " + str(real_errors[:2]) if real_errors else ""), flush=True)
