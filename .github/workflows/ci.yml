@@ -27,9 +27,9 @@ jobs:
           from pathlib import Path
           root = Path(".")
           skip = ("http://", "https://", "//", "#", "mailto:", "data:", "javascript:", "tel:", "about:")
-          pages = [root / "index.html", root / "cv.html", root / "404.html"] + sorted((root / "case-studies").glob("*.html"))
+          pages = [root / "index.html", root / "404.html"] + sorted((root / "case-studies").glob("*.html"))
           assert all(p.exists() for p in pages), "missing HTML pages"
-          for extra in ["i18n.js", "cv.pdf", "sitemap.xml", "health.json"]:
+          for extra in ["i18n.js", "sitemap.xml", "health.json"]:
               assert (root / extra).exists(), f"missing {extra}"
           missing = []
           for page in pages:

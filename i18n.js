@@ -24,7 +24,6 @@ window.APP_I18N = {
  "Geography": "Geografie",
  "Benelux, Middle-East & Nordics (Belgium, Netherlands, Luxembourg, Denmark, Norway, Sweden, Finland, Egypt, Monaco, Vatican City)": "Benelux, Midden-Oosten & Noord-Europa (België, Nederland, Luxemburg, Denemarken, Noorwegen, Zweden, Finland, Egypte, Monaco, Vaticaanstad)",
  "Active security clearance": "Actieve veiligheidsmachtiging",
- "Download CV": "Download cv",
  "Case studies": "Casestudies",
  "How I built the flagship tools - architecture, trade-offs and verification.": "Hoe ik de belangrijkste tools bouwde - architectuur, afwegingen en verificatie.",
  "Live status": "Live status",
