@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Smoke-test every live GitHub Pages app in a real browser."""
-import os, sys
+import os, re, sys
+from urllib.parse import urlparse
 from playwright.sync_api import sync_playwright
 
 TARGETS = [
@@ -18,13 +19,18 @@ TARGETS = [
     ("infinite-minecraft-html", "https://www.shenouda.nl/infinite-minecraft-html/play/", "Infinite Minecraft", "canvas"),
 ]
 
+ANALYTICS_HOSTS = {"www.googletagmanager.com", "static.cloudflareinsights.com"}
+
+
 def ignored_console_error(err):
     low = err.lower()
     if "favicon" in low or "404" in err or "failed to load resource" in low:
         return True
     # Cloudflare injects GTM/Web Analytics into shenouda.nl; strict page CSPs block them without affecting the app.
-    if "content security policy" in low and ("googletagmanager.com" in low or "cloudflareinsights.com" in low):
-        return True
+    if "content security policy" in low:
+        match = re.search(r"loading the script '([^']+)'", low)
+        if match and urlparse(match.group(1)).hostname in ANALYTICS_HOSTS:
+            return True
     return False
 
 
