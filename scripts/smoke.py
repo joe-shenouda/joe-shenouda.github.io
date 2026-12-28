@@ -5,17 +5,17 @@ from playwright.sync_api import sync_playwright
 
 TARGETS = [
     ("portfolio", "https://joe-shenouda.github.io/", "Joe Shenouda", ".project"),
-    ("IPTV-Viewer", "https://joe-shenouda.github.io/IPTV-Viewer/", "IPTV-Viewer", "input[aria-label='Search channels']"),
-    ("cloudchef", "https://joe-shenouda.github.io/cloudchef/", "CloudChef", "#master-search"),
-    ("osint-tools", "https://joe-shenouda.github.io/osint-tools/", "OSINT", "#search"),
-    ("Venice", "https://joe-shenouda.github.io/Venice-API-Image-Generator2/", "Venice", "#root"),
-    ("dots", "https://joe-shenouda.github.io/dots/", "Stippling", "#canvas"),
-    ("TerraNova", "https://joe-shenouda.github.io/TerraNova/", "Terra Nova", "canvas"),
-    ("Windows-Security-Checks", "https://joe-shenouda.github.io/Windows-Security-Checks/", "Windows-Security-Checks", "main"),
-    ("Secure-Password-Generator", "https://joe-shenouda.github.io/Secure-Password-Generator/", "Secure Password", "#generate"),
-    ("proxy-scraper", "https://joe-shenouda.github.io/proxy-scraper/", "ProxyScraper", "#rows"),
-    ("Interactive-Desktop-Environment", "https://joe-shenouda.github.io/Interactive-Desktop-Environment/", "Cyber-Consult Desktop", "body"),
-    ("infinite-minecraft-html", "https://joe-shenouda.github.io/infinite-minecraft-html/", "Infinite Minecraft", "canvas"),
+    ("IPTV-Viewer", "https://www.shenouda.nl/iptv-viewer/player/", "IPTV-Viewer", "input[aria-label='Search channels']"),
+    ("cloudchef", "https://www.shenouda.nl/cloudchef/", "CloudChef", "#master-search"),
+    ("osint-tools", "https://www.shenouda.nl/osint-tools/catalogue/", "OSINT", "#search"),
+    ("Venice", "https://www.shenouda.nl/venice-api-image-generator2/studio/", "Venice", "#root"),
+    ("dots", "https://www.shenouda.nl/dots/studio/", "Stippling", "#canvas"),
+    ("TerraNova", "https://www.shenouda.nl/terranova/studio/", "Terra Nova", "canvas"),
+    ("Windows-Security-Checks", "https://www.shenouda.nl/windows-security-checks/workbench/", "Windows-Security-Checks", "main"),
+    ("Secure-Password-Generator", "https://www.shenouda.nl/secure-password-generator/lab/", "Secure Password", "#generate"),
+    ("proxy-scraper", "https://www.shenouda.nl/proxy-scraper/dashboard/", "ProxyScraper", "#rows"),
+    ("Interactive-Desktop-Environment", "https://www.shenouda.nl/interactive-desktop-environment/cyberos/", "CyberOS", "body"),
+    ("infinite-minecraft-html", "https://www.shenouda.nl/infinite-minecraft-html/play/", "Infinite Minecraft", "canvas"),
 ]
 
 def main():
