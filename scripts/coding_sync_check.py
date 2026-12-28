@@ -207,7 +207,10 @@ def parse_page(doc):
                 elif "npmjs.com/package/" in href:
                     card["npm"].append(href.rstrip("/").split("/package/")[-1])
                 elif href.startswith("https://www.shenouda.nl/") and "/coding" not in href:
-                    card["site"].append(href)
+                    if label.strip().lower().startswith("website"):
+                        card["site"].append(href)
+                    else:
+                        card["live"].append(href)
                 else:
                     card["live"].append(href)
         cards[hm.group(1)] = card
