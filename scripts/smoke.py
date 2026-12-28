@@ -27,7 +27,7 @@ def ignored_console_error(err):
     if "favicon" in low or "404" in err or "failed to load resource" in low:
         return True
     # Cloudflare injects GTM/Web Analytics into shenouda.nl; strict page CSPs block them without affecting the app.
-    if "content security policy" in low:
+    if "content security" in low:
         match = re.search(r"loading the script '([^']+)'", low)
         if match and urlparse(match.group(1)).hostname in ANALYTICS_HOSTS:
             return True
