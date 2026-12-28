@@ -540,7 +540,7 @@ def main():
     status, hbody = http_get(HEALTH_URL, timeout=45, accept="application/json")
     if status == 200:
         try:
-            health_live = {r["repo"] for r in json.loads(hbody)["repos"] if r.get("live_status") is not None}
+            health_live = {r["repo"] for r in json.loads(hbody)["repos"] if r.get("live_status") is not None and r.get("live_demo", True)}
         except Exception:
             health_live = None
 

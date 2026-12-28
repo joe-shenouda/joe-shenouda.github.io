@@ -45,6 +45,13 @@ LIVE = {
     "clawdbot-moltbot-openclaw-detector": "https://www.shenouda.nl/clawdbot-moltbot-openclaw-detector/",
 }
 NPM = {"pg-migration-skill": "pg-migration-skill-mcp"}
+# Repos with an actual interactive live demo link on the /coding/ page (the remaining LIVE entries are
+# project pages whose uptime is checked here but which are linked from the page as Website links).
+LIVE_DEMOS = {
+    "cloudchef", "Windows-Security-Checks", "osint-tools", "Interactive-Desktop-Environment",
+    "IPTV-Viewer", "TerraNova", "Venice-API-Image-Generator2", "dots",
+    "infinite-minecraft-html", "Secure-Password-Generator", "proxy-scraper", "joe-shenouda.github.io",
+}
 
 
 def _build_headers(token: str) -> dict[str, str]:
@@ -181,6 +188,7 @@ def main() -> int:
             "dependabot_status": alert_status,
             "live_url": live_url,
             "live_status": live_status,
+            "live_demo": name in LIVE_DEMOS,
         }
         if npm_version:
             item["npm_version"] = npm_version
