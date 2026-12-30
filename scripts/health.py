@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build health.json (and a markdown digest) for all 24 public repositories."""
+"""Build health.json (and a markdown digest) for all 29 public repositories."""
 from __future__ import annotations
 
 import json
@@ -19,6 +19,7 @@ REPOS = [
     "Venice-API-Image-Generator2", "cloudchef", "joe-shenouda.github.io", "osint-tools",
     "pg-migration-skill", "agent-airlock", "agent-ctxtop", "ferrohttp", "cistep",
     "diffscope", "defenderskills", "evtxlens", "kestrelvault",
+    "threat-actor-intelligence", "cti-directory", "api-discovery", "equal-earth-explorer", "free-alternative-atlas",
 ]
 LIVE = {
     "IPTV-Viewer": "https://www.shenouda.nl/iptv-viewer/player/",
@@ -43,6 +44,11 @@ LIVE = {
     "defenderskills": "https://www.shenouda.nl/defenderskills/",
     "pg-migration-skill": "https://www.shenouda.nl/pg-migration-skill/",
     "clawdbot-moltbot-openclaw-detector": "https://www.shenouda.nl/clawdbot-moltbot-openclaw-detector/",
+    "threat-actor-intelligence": "https://www.shenouda.nl/threat-actor/",
+    "cti-directory": "https://www.shenouda.nl/comparison/",
+    "api-discovery": "https://www.shenouda.nl/api-directory/",
+    "equal-earth-explorer": "https://www.shenouda.nl/equal-earth/",
+    "free-alternative-atlas": "https://www.shenouda.nl/atlas/",
 }
 NPM = {"pg-migration-skill": "pg-migration-skill-mcp"}
 # Repos with an actual interactive live demo link on the /coding/ page (the remaining LIVE entries are
@@ -51,6 +57,7 @@ LIVE_DEMOS = {
     "cloudchef", "Windows-Security-Checks", "osint-tools", "Interactive-Desktop-Environment",
     "IPTV-Viewer", "TerraNova", "Venice-API-Image-Generator2", "dots",
     "infinite-minecraft-html", "Secure-Password-Generator", "proxy-scraper", "joe-shenouda.github.io",
+    "threat-actor-intelligence", "cti-directory", "api-discovery", "equal-earth-explorer", "free-alternative-atlas",
 }
 
 
