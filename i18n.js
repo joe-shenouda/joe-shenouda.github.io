@@ -27,7 +27,7 @@ window.APP_I18N = {
  "Case studies": "Casestudies",
  "How I built the flagship tools - architecture, trade-offs and verification.": "Hoe ik de belangrijkste tools bouwde - architectuur, afwegingen en verificatie.",
  "Live status": "Live status",
- "Health of all 24 public repositories, refreshed daily from GitHub Actions.": "Status van alle 24 openbare repositories, dagelijks bijgewerkt via GitHub Actions.",
+ "Health of all 29 public repositories, refreshed daily from GitHub Actions.": "Status van alle 29 openbare repositories, dagelijks bijgewerkt via GitHub Actions.",
  "Read case study": "Lees casestudy",
  "Repository health is loading...": "Repositorystatus wordt geladen...",
  "Refresh": "Vernieuwen",
@@ -41,7 +41,7 @@ window.APP_I18N = {
  "Awesome Cyber Skills": "Awesome Cyber Skills",
  "Release": "Release",
  "Releases": "Releases",
- "All 24 repositories": "Alle 24 repositories"
+ "All 29 repositories": "Alle 29 repositories"
 };
 (function () {
   "use strict";

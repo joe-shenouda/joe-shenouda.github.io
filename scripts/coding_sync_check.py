@@ -74,6 +74,11 @@ SITE_PAGES = {
     "infinite-minecraft-html": "https://www.shenouda.nl/infinite-minecraft-html/",
     "Secure-Password-Generator": "https://www.shenouda.nl/secure-password-generator/",
     "proxy-scraper": "https://www.shenouda.nl/proxy-scraper/",
+    "threat-actor-intelligence": "https://www.shenouda.nl/threat-actor-intelligence/",
+    "cti-directory": "https://www.shenouda.nl/cti-directory/",
+    "api-discovery": "https://www.shenouda.nl/api-discovery/",
+    "equal-earth-explorer": "https://www.shenouda.nl/equal-earth-explorer/",
+    "free-alternative-atlas": "https://www.shenouda.nl/free-alternative-atlas/",
 }
 
 

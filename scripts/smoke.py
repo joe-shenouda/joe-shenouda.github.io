@@ -17,6 +17,11 @@ TARGETS = [
     ("proxy-scraper", "https://www.shenouda.nl/proxy-scraper/dashboard/", "ProxyScraper", "#rows"),
     ("Interactive-Desktop-Environment", "https://www.shenouda.nl/interactive-desktop-environment/cyberos/", "CyberOS", "body"),
     ("infinite-minecraft-html", "https://www.shenouda.nl/infinite-minecraft-html/play/", "Infinite Minecraft", "canvas"),
+    ("Threat Actor Intelligence", "https://www.shenouda.nl/threat-actor/", "Threat Actor", "#actorsGrid"),
+    ("CTI Directory", "https://www.shenouda.nl/comparison/", "CTI Directory", "#cardsViewContainer"),
+    ("API Discovery", "https://www.shenouda.nl/api-directory/", "API Discovery", "#catGrid"),
+    ("Equal Earth", "https://www.shenouda.nl/equal-earth/", "Equal Earth", "#viewer"),
+    ("Free Alternative Atlas", "https://www.shenouda.nl/atlas/", "Free Alternative Atlas", "#heroSearchForm"),
 ]
 
 ANALYTICS_HOSTS = {"www.googletagmanager.com", "static.cloudflareinsights.com"}
