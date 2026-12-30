@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T12:57:32Z",
+ "generated_at": "2026-12-30T13:15:47Z",
  "repos": [
   {
    "repo": "awesome-cyber-skills",
@@ -189,7 +189,7 @@
    "homepage": "https://joe-shenouda.github.io/",
    "stars": 1,
    "latest_release": "v1.2",
-   "workflow": "CI \u2014 Portfolio Site Checks",
+   "workflow": "Coding page sync",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "dependabot_status": "forbidden",
@@ -344,7 +344,7 @@
    "homepage": "https://www.shenouda.nl/threat-actor-intelligence/",
    "stars": 1,
    "latest_release": null,
-   "workflow": "OpenSSF Scorecard",
+   "workflow": "CI",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "dependabot_status": "forbidden",
@@ -372,7 +372,7 @@
    "homepage": "https://www.shenouda.nl/api-discovery/",
    "stars": 1,
    "latest_release": null,
-   "workflow": "OpenSSF Scorecard",
+   "workflow": "CI",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "dependabot_status": "forbidden",
@@ -400,7 +400,7 @@
    "homepage": "https://www.shenouda.nl/free-alternative-atlas/",
    "stars": 1,
    "latest_release": null,
-   "workflow": "OpenSSF Scorecard",
+   "workflow": "CI",
    "workflow_conclusion": "success",
    "dependabot_open": null,
    "dependabot_status": "forbidden",
