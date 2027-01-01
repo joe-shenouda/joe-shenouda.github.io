@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T14:35:18Z",
+ "generated_at": "2027-01-01T15:00:05Z",
  "repos": [
   {
    "repo": "awesome-cyber-skills",
@@ -8,7 +8,7 @@
    "stars": 4907,
    "latest_release": "28-12-2026",
    "workflow": "CI",
-   "workflow_conclusion": "success",
+   "workflow_conclusion": "failure",
    "dependabot_open": null,
    "dependabot_status": "forbidden",
    "live_url": "https://www.shenouda.nl/awesome-cyber-skills/",
