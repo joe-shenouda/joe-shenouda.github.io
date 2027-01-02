@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-01T16:51:04Z",
+ "generated_at": "2027-01-02T13:46:27Z",
  "repos": [
   {
    "repo": "awesome-cyber-skills",
    "description": "Hands-on cybersecurity labs, vulnerable applications and cyber ranges for practicing offensive and defensive security skills",
    "homepage": "https://www.shenouda.nl/awesome-cyber-skills/",
-   "stars": 4907,
+   "stars": 4909,
    "latest_release": "28-12-2026",
    "workflow": "CI",
    "workflow_conclusion": "success",
@@ -201,7 +201,7 @@
    "repo": "osint-tools",
    "description": "Curated OSINT tools and resources for information gathering, cybersecurity, reverse searching, bug bounty, trust and safety, and red team operations.",
    "homepage": "https://www.shenouda.nl/osint-tools/",
-   "stars": 61,
+   "stars": 60,
    "latest_release": "1.4",
    "workflow": "Weekly link check",
    "workflow_conclusion": "success",
